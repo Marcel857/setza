@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-11-28T21:29:45Z",
+  "updated": "2026-11-29T02:32:56Z",
   "threshold": 60,
-  "count": 4,
+  "count": 3,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -51,22 +51,6 @@
       ],
       "age_days": 21,
       "is_match": true,
-      "is_new": false
-    },
-    {
-      "title": "[ VO2 Brand Experience] - Product Designer Retail",
-      "company": "VO2 Group",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-brand-experience-product-designer-retail-paris-france-357747",
-      "source": "Arbeitnow",
-      "location": "Paris, France",
-      "remote": false,
-      "score": 47,
-      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 0,
-      "is_match": false,
       "is_new": false
     }
   ]
