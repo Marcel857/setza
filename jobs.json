@@ -1,6 +1,6 @@
 {
   "app": "Setza",
-  "updated": "2026-11-29T02:32:56Z",
+  "updated": "2026-11-29T11:26:12Z",
   "threshold": 60,
   "count": 3,
   "jobs": [
@@ -17,7 +17,7 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
