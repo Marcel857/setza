@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-11-29T11:26:12Z",
+  "updated": "2026-11-29T19:28:40Z",
   "threshold": 60,
-  "count": 3,
+  "count": 4,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -33,7 +33,7 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 9,
+      "age_days": 10,
       "is_match": true,
       "is_new": true
     },
@@ -49,8 +49,24 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 21,
+      "age_days": 22,
       "is_match": true,
+      "is_new": false
+    },
+    {
+      "title": "Beauty Salon sucht Mitarbeiterin : Wimpernstylistin, Nageldesignerin, Kosmetikerin EFZ mit Sachkundenachweis",
+      "company": "Augenblick Beauty factory",
+      "url": "https://www.arbeitnow.ch/jobs/companies/augenblick-beauty-factory/beauty-salon-sucht-mitarbeiterin-wimpernstylistin-nageldesignerin-kosmetikerin-efz-mit-sachkundenachweis-kilchberg-45125",
+      "source": "Arbeitnow",
+      "location": "Kilchberg",
+      "remote": false,
+      "score": 42,
+      "reasons": "Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": false,
       "is_new": false
     }
   ]
