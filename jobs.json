@@ -1,9 +1,45 @@
 {
   "app": "Setza",
-  "updated": "2026-11-30T10:57:56Z",
+  "updated": "2026-11-30T23:57:04Z",
   "threshold": 60,
-  "count": 5,
+  "count": 9,
   "jobs": [
+    {
+      "title": "Grafikdesigner/Kommunikationsdesigner (m/w/d)",
+      "company": "act&react GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/actreact-gmbh/grafikdesigner-kommunikationsdesigner-dortmund-72932",
+      "source": "Arbeitnow",
+      "location": "Dortmund",
+      "remote": false,
+      "score": 87,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Packaging/Print",
+        "Social Media",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Brand Visual & Performance Designer [all genders]",
+      "company": "yummy",
+      "url": "https://www.arbeitnow.com/jobs/companies/yummy/brand-visual-performance-designer-all-genders-munich-168116",
+      "source": "Arbeitnow",
+      "location": "Munich",
+      "remote": false,
+      "score": 82,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "tags": [
+        "Packaging/Print",
+        "Branding",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -22,6 +58,20 @@
       "is_new": true
     },
     {
+      "title": "Front End RTL Designer / SoC integration",
+      "company": "Vertical Compute",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-front-end-rtl-designer-soc-integration-grenoble-44855",
+      "source": "Arbeitnow",
+      "location": "Remote job",
+      "remote": true,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
       "title": "Product Designer",
       "company": "Tebra",
       "url": "https://weworkremotely.com/remote-jobs/tebra-product-designer",
@@ -33,7 +83,7 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 10,
+      "age_days": 11,
       "is_match": true,
       "is_new": true
     },
@@ -49,9 +99,39 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 22,
+      "age_days": 23,
       "is_match": true,
       "is_new": false
+    },
+    {
+      "title": "Product Designer",
+      "company": "Glimmer",
+      "url": "https://www.arbeitnow.com/jobs/companies/glimmer/product-designer-berlin-431028",
+      "source": "Arbeitnow",
+      "location": "Berlin",
+      "remote": false,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "System Designer II",
+      "company": "Everon",
+      "url": "https://himalayas.app/companies/everon/jobs/system-designer-ii?utm_source=api",
+      "source": "Himalayas",
+      "location": "United States",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
     },
     {
       "title": "Dental CAD Designer - Crowns (exocad / 3Shape)",
@@ -66,20 +146,6 @@
       "age_days": 0,
       "is_match": true,
       "is_new": true
-    },
-    {
-      "title": "Stage 3D Design & Motion Graphics",
-      "company": "Handpicked",
-      "url": "https://www.arbeitnow.nl/jobs/companies/handpicked/stage-3d-design-motion-graphics-breda-317292",
-      "source": "Arbeitnow",
-      "location": "Breda, Noord-Brabant, Nederland",
-      "remote": false,
-      "score": 47,
-      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
-      "is_match": false,
-      "is_new": false
     }
   ]
 }
