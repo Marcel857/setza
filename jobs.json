@@ -1,40 +1,20 @@
 {
   "app": "Setza",
-  "updated": "2026-11-30T23:57:04Z",
+  "updated": "2026-12-01T14:47:32Z",
   "threshold": 60,
-  "count": 9,
+  "count": 8,
   "jobs": [
     {
-      "title": "Grafikdesigner/Kommunikationsdesigner (m/w/d)",
-      "company": "act&react GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/actreact-gmbh/grafikdesigner-kommunikationsdesigner-dortmund-72932",
-      "source": "Arbeitnow",
-      "location": "Dortmund",
-      "remote": false,
-      "score": 87,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Social Media",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Brand Visual & Performance Designer [all genders]",
-      "company": "yummy",
-      "url": "https://www.arbeitnow.com/jobs/companies/yummy/brand-visual-performance-designer-all-genders-munich-168116",
-      "source": "Arbeitnow",
-      "location": "Munich",
-      "remote": false,
+      "title": "Apparel Designer",
+      "company": "Fresh Prints",
+      "url": "https://jobicy.com/jobs/165262-apparel-designer",
+      "source": "Jobicy",
+      "location": "Philippines",
+      "remote": true,
       "score": 82,
       "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
       "tags": [
-        "Packaging/Print",
-        "Branding",
-        "Fotografie"
+        "Packaging/Print"
       ],
       "age_days": 0,
       "is_match": true,
@@ -53,16 +33,48 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 3,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Front End RTL Designer / SoC integration",
-      "company": "Vertical Compute",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-front-end-rtl-designer-soc-integration-grenoble-44855",
+      "title": "UX/UI Designer (All Genders)",
+      "company": "Skdse",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/ux-ui-designer-all-genders-berlin-226411",
       "source": "Arbeitnow",
-      "location": "Remote job",
+      "location": "Berlin",
+      "remote": false,
+      "score": 80,
+      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Gehalt angegeben",
+      "tags": [
+        "Junior"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Simulation Product Designer (All Genders)",
+      "company": "Skdse",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/simulation-product-designer-all-genders-munich-bavaria-466309",
+      "source": "Arbeitnow",
+      "location": "Munich, Bavaria",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Gehalt angegeben",
+      "tags": [
+        "Packaging/Print"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer, Money",
+      "company": "MetaMask",
+      "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
       "remote": true,
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
@@ -104,45 +116,17 @@
       "is_new": false
     },
     {
-      "title": "Product Designer",
-      "company": "Glimmer",
-      "url": "https://www.arbeitnow.com/jobs/companies/glimmer/product-designer-berlin-431028",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": false,
+      "title": "CRO-Focused Web Designer",
+      "company": "Fuelerate",
+      "url": "https://himalayas.app/companies/fuelerate/jobs/cro-focused-web-designer?utm_source=api",
+      "source": "Himalayas",
+      "location": "",
+      "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [
         "Branding"
       ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "System Designer II",
-      "company": "Everon",
-      "url": "https://himalayas.app/companies/everon/jobs/system-designer-ii?utm_source=api",
-      "source": "Himalayas",
-      "location": "United States",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Dental CAD Designer - Crowns (exocad / 3Shape)",
-      "company": "Snap Dental Labs",
-      "url": "https://weworkremotely.com/remote-jobs/snap-dental-labs-dental-cad-designer-crowns-exocad-3shape",
-      "source": "WeWorkRemotely",
-      "location": "Europe Only",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
       "age_days": 0,
       "is_match": true,
       "is_new": true
