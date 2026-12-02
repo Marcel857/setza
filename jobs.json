@@ -1,25 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-01T14:47:32Z",
+  "updated": "2026-12-02T12:50:03Z",
   "threshold": 60,
-  "count": 8,
+  "count": 9,
   "jobs": [
-    {
-      "title": "Apparel Designer",
-      "company": "Fresh Prints",
-      "url": "https://jobicy.com/jobs/165262-apparel-designer",
-      "source": "Jobicy",
-      "location": "Philippines",
-      "remote": true,
-      "score": 82,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
-      "tags": [
-        "Packaging/Print"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -33,41 +17,41 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 4,
+      "age_days": 5,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "UX/UI Designer (All Genders)",
-      "company": "Skdse",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/ux-ui-designer-all-genders-berlin-226411",
+      "title": "Visiting Brand Designer",
+      "company": "Peec AI",
+      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/visiting-brand-designer-berlin-284463",
       "source": "Arbeitnow",
       "location": "Berlin",
       "remote": false,
-      "score": 80,
-      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Gehalt angegeben",
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [
-        "Junior"
+        "Branding"
       ],
       "age_days": 0,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Simulation Product Designer (All Genders)",
-      "company": "Skdse",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/simulation-product-designer-all-genders-munich-bavaria-466309",
-      "source": "Arbeitnow",
-      "location": "Munich, Bavaria",
-      "remote": false,
+      "title": "UX Designer | EMEA | Contract",
+      "company": "Fueled",
+      "url": "https://jobicy.com/jobs/158378-ux-designer-emea-contract",
+      "source": "Jobicy",
+      "location": "EMEA",
+      "remote": true,
       "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Gehalt angegeben",
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [
-        "Packaging/Print"
+        "Branding"
       ],
       "age_days": 0,
       "is_match": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Product Designer, Money",
@@ -79,7 +63,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -95,7 +79,7 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 11,
+      "age_days": 12,
       "is_match": true,
       "is_new": true
     },
@@ -111,22 +95,50 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 23,
+      "age_days": 24,
       "is_match": true,
       "is_new": false
     },
     {
-      "title": "CRO-Focused Web Designer",
-      "company": "Fuelerate",
-      "url": "https://himalayas.app/companies/fuelerate/jobs/cro-focused-web-designer?utm_source=api",
-      "source": "Himalayas",
-      "location": "",
-      "remote": true,
+      "title": "UX / UI Designer",
+      "company": "TechBiz Global GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/ux-ui-designer-berlin-257271",
+      "source": "Arbeitnow",
+      "location": "Berlin, Berlin, Germany",
+      "remote": false,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [
-        "Branding"
+        "Fotografie"
       ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "Dropbox",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "Dropbox",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
       "age_days": 0,
       "is_match": true,
       "is_new": true
