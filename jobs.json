@@ -1,9 +1,26 @@
 {
   "app": "Setza",
-  "updated": "2026-12-02T12:50:03Z",
+  "updated": "2026-12-03T15:34:11Z",
   "threshold": 60,
-  "count": 9,
+  "count": 13,
   "jobs": [
+    {
+      "title": "Grafikdesignerin/ Mediengestalterin (w/m/d)",
+      "company": "Sterntaler GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/sterntaler-gmbh/grafikdesignerin-mediengestalterin-dornburg-345443",
+      "source": "Arbeitnow",
+      "location": "Dornburg",
+      "remote": false,
+      "score": 82,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "tags": [
+        "Packaging/Print",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -17,32 +34,58 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 5,
+      "age_days": 6,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Visiting Brand Designer",
-      "company": "Peec AI",
-      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/visiting-brand-designer-berlin-284463",
+      "title": "UX/UI Designer (w/m/d)",
+      "company": "NDI - Neue Deutsche Infrastruktur GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/ux-ui-designer-berlin-324614",
       "source": "Arbeitnow",
       "location": "Berlin",
       "remote": false,
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding"
-      ],
+      "tags": [],
       "age_days": 0,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "UX Designer | EMEA | Contract",
-      "company": "Fueled",
-      "url": "https://jobicy.com/jobs/158378-ux-designer-emea-contract",
-      "source": "Jobicy",
-      "location": "EMEA",
+      "title": "Produktdesigner (m/w/d)",
+      "company": "GSG Great Sports GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/gsg-great-sports-gmbh/produktdesigner-unna-265227",
+      "source": "Arbeitnow",
+      "location": "Unna",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "Grape Health",
+      "url": "https://www.arbeitnow.ch/jobs/companies/grape-health/product-designer-zurich-70746",
+      "source": "Arbeitnow",
+      "location": "Zürich",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Sr. Product Designer - Measurement, Data, & AI",
+      "company": "Pinterest",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
       "remote": true,
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
@@ -51,7 +94,7 @@
       ],
       "age_days": 0,
       "is_match": true,
-      "is_new": false
+      "is_new": true
     },
     {
       "title": "Product Designer, Money",
@@ -63,7 +106,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
@@ -79,7 +122,7 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 12,
+      "age_days": 13,
       "is_match": true,
       "is_new": true
     },
@@ -95,17 +138,33 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 24,
+      "age_days": 25,
       "is_match": true,
       "is_new": false
     },
     {
-      "title": "UX / UI Designer",
-      "company": "TechBiz Global GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/ux-ui-designer-berlin-257271",
-      "source": "Arbeitnow",
-      "location": "Berlin, Berlin, Germany",
-      "remote": false,
+      "title": "Designer - Júnior | V4 Fares & Co",
+      "company": "V4 Company",
+      "url": "https://himalayas.app/companies/v4-company/jobs/designer-junior-v4-fares-co?utm_source=api",
+      "source": "Himalayas",
+      "location": "Brazil",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Designer - Pleno | V4 CWJ & Co",
+      "company": "V4 Company",
+      "url": "https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-cwj-co?utm_source=api",
+      "source": "Himalayas",
+      "location": "Brazil",
+      "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [
@@ -125,7 +184,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -139,7 +198,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     }
