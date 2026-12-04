@@ -1,26 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-03T15:34:11Z",
+  "updated": "2026-12-04T08:50:53Z",
   "threshold": 60,
-  "count": 13,
+  "count": 10,
   "jobs": [
-    {
-      "title": "Grafikdesignerin/ Mediengestalterin (w/m/d)",
-      "company": "Sterntaler GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/sterntaler-gmbh/grafikdesignerin-mediengestalterin-dornburg-345443",
-      "source": "Arbeitnow",
-      "location": "Dornburg",
-      "remote": false,
-      "score": 82,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
-      "tags": [
-        "Packaging/Print",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -34,35 +17,7 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 6,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "UX/UI Designer (w/m/d)",
-      "company": "NDI - Neue Deutsche Infrastruktur GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/ux-ui-designer-berlin-324614",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Produktdesigner (m/w/d)",
-      "company": "GSG Great Sports GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/gsg-great-sports-gmbh/produktdesigner-unna-265227",
-      "source": "Arbeitnow",
-      "location": "Unna",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
+      "age_days": 7,
       "is_match": true,
       "is_new": true
     },
@@ -76,7 +31,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -92,7 +47,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -106,7 +61,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 2,
+      "age_days": 3,
       "is_match": true,
       "is_new": true
     },
@@ -122,7 +77,7 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 13,
+      "age_days": 14,
       "is_match": true,
       "is_new": true
     },
@@ -138,36 +93,36 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 25,
+      "age_days": 26,
       "is_match": true,
       "is_new": false
     },
     {
-      "title": "Designer - Júnior | V4 Fares & Co",
-      "company": "V4 Company",
-      "url": "https://himalayas.app/companies/v4-company/jobs/designer-junior-v4-fares-co?utm_source=api",
-      "source": "Himalayas",
-      "location": "Brazil",
+      "title": "Sr. Product Designer",
+      "company": "hims &#038; hers",
+      "url": "https://jobicy.com/jobs/166927-sr-product-designer",
+      "source": "Jobicy",
+      "location": "USA",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Fotografie"
-      ],
+      "tags": [],
       "age_days": 0,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Designer - Pleno | V4 CWJ & Co",
-      "company": "V4 Company",
-      "url": "https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-cwj-co?utm_source=api",
-      "source": "Himalayas",
-      "location": "Brazil",
+      "title": "Social & Motion Brand Designer",
+      "company": "OKX",
+      "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [
+        "Branding",
+        "Social Media",
         "Fotografie"
       ],
       "age_days": 0,
@@ -184,7 +139,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
@@ -198,7 +153,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     }
