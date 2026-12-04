@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-04T08:50:53Z",
+  "updated": "2026-12-04T17:41:08Z",
   "threshold": 60,
-  "count": 10,
+  "count": 11,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -18,20 +18,6 @@
         "Branding"
       ],
       "age_days": 7,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer",
-      "company": "Grape Health",
-      "url": "https://www.arbeitnow.ch/jobs/companies/grape-health/product-designer-zurich-70746",
-      "source": "Arbeitnow",
-      "location": "Zürich",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -93,20 +79,36 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 26,
+      "age_days": 27,
       "is_match": true,
       "is_new": false
     },
     {
-      "title": "Sr. Product Designer",
-      "company": "hims &#038; hers",
-      "url": "https://jobicy.com/jobs/166927-sr-product-designer",
-      "source": "Jobicy",
-      "location": "USA",
+      "title": "Architectural Designer",
+      "company": "SolveNow, Inc.",
+      "url": "https://himalayas.app/companies/solvenow-inc/jobs/architectural-designer?utm_source=api",
+      "source": "Himalayas",
+      "location": "United States",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Social & Motion Brand Designer",
+      "company": "OKX",
+      "url": "https://jobicy.com/jobs/167411-social-motion-brand-designer",
+      "source": "Jobicy",
+      "location": "EMEA",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Branding"
+      ],
       "age_days": 0,
       "is_match": true,
       "is_new": true
@@ -156,6 +158,20 @@
       "age_days": 2,
       "is_match": true,
       "is_new": true
+    },
+    {
+      "title": "Product Design",
+      "company": "Axle Careers",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/product-design-london-152596",
+      "source": "Arbeitnow",
+      "location": "London",
+      "remote": false,
+      "score": 47,
+      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
+      "is_match": false,
+      "is_new": false
     }
   ]
 }
