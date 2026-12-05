@@ -1,13 +1,13 @@
 {
   "app": "Setza",
-  "updated": "2026-12-05T00:34:50Z",
+  "updated": "2026-12-05T08:44:11Z",
   "threshold": 60,
-  "count": 9,
+  "count": 12,
   "jobs": [
     {
       "title": "Content Designer II",
       "company": "Affirm",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-content-designer-ii",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-content-designer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "WeWorkRemotely",
       "location": "Anywhere in the World",
       "remote": true,
@@ -17,14 +17,28 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 7,
+      "age_days": 8,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "Vestiairecollective",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vestiairecollective/product-designer-paris-37675",
+      "source": "Arbeitnow",
+      "location": "Paris",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
     {
       "title": "Sr. Product Designer - Measurement, Data, & AI",
       "company": "Pinterest",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "WeWorkRemotely",
       "location": "Anywhere in the World",
       "remote": true,
@@ -40,21 +54,21 @@
     {
       "title": "Product Designer, Money",
       "company": "MetaMask",
-      "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
+      "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "WeWorkRemotely",
       "location": "Anywhere in the World",
       "remote": true,
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 3,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
     {
       "title": "Product Designer",
       "company": "Tebra",
-      "url": "https://weworkremotely.com/remote-jobs/tebra-product-designer",
+      "url": "https://weworkremotely.com/remote-jobs/tebra-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "WeWorkRemotely",
       "location": "Anywhere in the World",
       "remote": true,
@@ -70,7 +84,7 @@
     {
       "title": "Instructional Designer",
       "company": "MedAmerica",
-      "url": "https://weworkremotely.com/remote-jobs/medamerica-instructional-designer",
+      "url": "https://weworkremotely.com/remote-jobs/medamerica-instructional-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "WeWorkRemotely",
       "location": "USA Only",
       "remote": true,
@@ -81,20 +95,18 @@
       ],
       "age_days": 27,
       "is_match": true,
-      "is_new": false
+      "is_new": true
     },
     {
-      "title": "Social & Motion Brand Designer",
-      "company": "OKX",
-      "url": "https://jobicy.com/jobs/167411-social-motion-brand-designer",
-      "source": "Jobicy",
-      "location": "EMEA",
-      "remote": true,
+      "title": "UX Designer",
+      "company": "Sanovio",
+      "url": "https://www.arbeitnow.com/jobs/companies/sanovio/ux-designer-munich-6701",
+      "source": "Arbeitnow",
+      "location": "Munich",
+      "remote": false,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding"
-      ],
+      "tags": [],
       "age_days": 0,
       "is_match": true,
       "is_new": true
@@ -102,7 +114,7 @@
     {
       "title": "Social & Motion Brand Designer",
       "company": "OKX",
-      "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
+      "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "WeWorkRemotely",
       "location": "Anywhere in the World",
       "remote": true,
@@ -120,7 +132,7 @@
     {
       "title": "Product Designer",
       "company": "Dropbox",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "WeWorkRemotely",
       "location": "Anywhere in the World",
       "remote": true,
@@ -134,7 +146,7 @@
     {
       "title": "Product Designer",
       "company": "Dropbox",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "WeWorkRemotely",
       "location": "Anywhere in the World",
       "remote": true,
@@ -144,6 +156,37 @@
       "age_days": 3,
       "is_match": true,
       "is_new": true
+    },
+    {
+      "title": "CDI - CREATIVE DESIGNER - BRAND CONCEPTS (H/F)",
+      "company": "JACQUEMUS",
+      "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-creative-designer-brand-concepts-h-f-paris-hq-ile-de-france-75020",
+      "source": "Arbeitnow",
+      "location": "Paris HQ, Île de France",
+      "remote": false,
+      "score": 47,
+      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": false,
+      "is_new": false
+    },
+    {
+      "title": "Product Designer confirmé - CDI Paris - Theodo Experience",
+      "company": "Theodo",
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-designer-confirme-cdi-paris-theodo-experience-490521",
+      "source": "Arbeitnow",
+      "location": "Paris",
+      "remote": false,
+      "score": 47,
+      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
+      "is_match": false,
+      "is_new": false
     }
   ]
 }
