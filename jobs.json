@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-05T17:43:01Z",
+  "updated": "2026-12-05T23:46:19Z",
   "threshold": 60,
-  "count": 13,
+  "count": 12,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -22,20 +22,6 @@
       "is_new": true
     },
     {
-      "title": "Product Designer",
-      "company": "Vestiairecollective",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vestiairecollective/product-designer-paris-37675",
-      "source": "Arbeitnow",
-      "location": "Paris",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
       "title": "Sr. Product Designer - Measurement, Data, & AI",
       "company": "Pinterest",
       "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -47,7 +33,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 2,
+      "age_days": 3,
       "is_match": true,
       "is_new": true
     },
@@ -77,7 +63,7 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 15,
+      "age_days": 16,
       "is_match": true,
       "is_new": true
     },
@@ -112,6 +98,23 @@
       "is_new": true
     },
     {
+      "title": "Designer Gráfico Sênior",
+      "company": "Atlas Technologies",
+      "url": "https://himalayas.app/companies/atlas-technologies/jobs/designer-grafico-senior?utm_source=api",
+      "source": "Himalayas",
+      "location": "Brazil",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Branding",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
       "title": "Social & Motion Brand Designer",
       "company": "OKX",
       "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -125,7 +128,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
@@ -139,7 +142,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 3,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
@@ -153,7 +156,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 3,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
@@ -170,20 +173,6 @@
         "Branding",
         "Fotografie"
       ],
-      "age_days": 0,
-      "is_match": false,
-      "is_new": false
-    },
-    {
-      "title": "Product Designer confirmé - CDI Paris - Theodo Experience",
-      "company": "Theodo",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-designer-confirme-cdi-paris-theodo-experience-490521",
-      "source": "Arbeitnow",
-      "location": "Paris",
-      "remote": false,
-      "score": 47,
-      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
       "age_days": 0,
       "is_match": false,
       "is_new": false
