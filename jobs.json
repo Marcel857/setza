@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-05T08:44:11Z",
+  "updated": "2026-12-05T17:43:01Z",
   "threshold": 60,
-  "count": 12,
+  "count": 13,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -93,21 +93,21 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 27,
+      "age_days": 28,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "UX Designer",
-      "company": "Sanovio",
-      "url": "https://www.arbeitnow.com/jobs/companies/sanovio/ux-designer-munich-6701",
-      "source": "Arbeitnow",
-      "location": "Munich",
-      "remote": false,
+      "title": "Product Designer - Remote",
+      "company": "TermGrid",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
+      "source": "RemoteOK",
+      "location": "US Only",
+      "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -183,6 +183,20 @@
       "remote": false,
       "score": 47,
       "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
+      "is_match": false,
+      "is_new": false
+    },
+    {
+      "title": "Production Equipment Designer - Instruments - Part-time - 6 months",
+      "company": "Distalmotion",
+      "url": "https://www.arbeitnow.ch/jobs/companies/distalmotion/production-equipment-designer-instruments-part-time-6-months-epalinges-81281",
+      "source": "Arbeitnow",
+      "location": "Épalinges, Switzerland",
+      "remote": false,
+      "score": 42,
+      "reasons": "Design-Fokus, Deutsch ausreichend",
       "tags": [],
       "age_days": 0,
       "is_match": false,
