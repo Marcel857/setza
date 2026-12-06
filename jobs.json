@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-05T23:46:19Z",
+  "updated": "2026-12-06T05:37:32Z",
   "threshold": 60,
-  "count": 12,
+  "count": 10,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -98,23 +98,6 @@
       "is_new": true
     },
     {
-      "title": "Designer Gráfico Sênior",
-      "company": "Atlas Technologies",
-      "url": "https://himalayas.app/companies/atlas-technologies/jobs/designer-grafico-senior?utm_source=api",
-      "source": "Himalayas",
-      "location": "Brazil",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
       "title": "Social & Motion Brand Designer",
       "company": "OKX",
       "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -159,23 +142,6 @@
       "age_days": 4,
       "is_match": true,
       "is_new": true
-    },
-    {
-      "title": "CDI - CREATIVE DESIGNER - BRAND CONCEPTS (H/F)",
-      "company": "JACQUEMUS",
-      "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-creative-designer-brand-concepts-h-f-paris-hq-ile-de-france-75020",
-      "source": "Arbeitnow",
-      "location": "Paris HQ, Île de France",
-      "remote": false,
-      "score": 47,
-      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": false,
-      "is_new": false
     },
     {
       "title": "Production Equipment Designer - Instruments - Part-time - 6 months",
