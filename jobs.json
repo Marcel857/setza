@@ -1,9 +1,27 @@
 {
   "app": "Setza",
-  "updated": "2026-12-06T05:37:32Z",
+  "updated": "2026-12-06T15:08:49Z",
   "threshold": 60,
-  "count": 10,
+  "count": 13,
   "jobs": [
+    {
+      "title": "Grafikdesigner mit Schwerpunkt Verpackung & Einkauf (m/w/d)",
+      "company": "Adam & Eve Beautylounge GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/adam-eve-beautylounge-gmbh/grafikdesigner-mit-schwerpunkt-verpackung-einkauf-hamburg-379838",
+      "source": "Arbeitnow",
+      "location": "Hamburg",
+      "remote": false,
+      "score": 82,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "tags": [
+        "Packaging/Print",
+        "Branding",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -17,7 +35,39 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 8,
+      "age_days": 9,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer, Docs & Learning",
+      "company": "Tailscale",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer, Docs & Learning",
+      "company": "Tailscale",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -47,7 +97,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 4,
+      "age_days": 5,
       "is_match": true,
       "is_new": true
     },
@@ -93,7 +143,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
@@ -153,7 +203,7 @@
       "score": 42,
       "reasons": "Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": false,
       "is_new": false
     }
