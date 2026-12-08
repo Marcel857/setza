@@ -1,9 +1,44 @@
 {
   "app": "Setza",
-  "updated": "2026-12-07T14:37:22Z",
+  "updated": "2026-12-08T03:57:41Z",
   "threshold": 60,
-  "count": 12,
+  "count": 15,
   "jobs": [
+    {
+      "title": "Mediengestalter (m/w/d) Print & Werbetechnik",
+      "company": "print and more",
+      "url": "https://www.arbeitnow.com/jobs/companies/print-and-more/mediengestalter-print-werbetechnik-neumarkt-in-der-oberpfalz-315395",
+      "source": "Arbeitnow",
+      "location": "Neumarkt in der Oberpfalz",
+      "remote": false,
+      "score": 100,
+      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Packaging/Print",
+        "Junior"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Mediengestalter/Grafikdesigner (m/w/d)",
+      "company": "Bäcker Görtz GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/backer-gortz-gmbh/mediengestalter-grafikdesigner-ludwigshafen-152964",
+      "source": "Arbeitnow",
+      "location": "Ludwigshafen, Rheinland-Pfalz, Deutschland",
+      "remote": false,
+      "score": 87,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Packaging/Print",
+        "Social Media",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -65,7 +100,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 4,
+      "age_days": 5,
       "is_match": true,
       "is_new": true
     },
@@ -95,23 +130,21 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 17,
+      "age_days": 18,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Instructional Designer",
-      "company": "MedAmerica",
-      "url": "https://weworkremotely.com/remote-jobs/medamerica-instructional-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "source": "WeWorkRemotely",
-      "location": "USA Only",
+      "title": "Sr. Product Designer",
+      "company": "Tithely",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
+      "source": "RemoteOK",
+      "location": "US Only",
       "remote": true,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 29,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -130,6 +163,34 @@
       "is_new": true
     },
     {
+      "title": "Intermediate Graphic Designer",
+      "company": "Kaseya",
+      "url": "https://jobicy.com/jobs/167955-intermediate-graphic-designer-2",
+      "source": "Jobicy",
+      "location": "Canada",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "ICT Designer, Remote (US)",
+      "company": "AECOM",
+      "url": "https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "source": "WeWorkRemotely",
+      "location": "USA Only",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
       "title": "Social & Motion Brand Designer",
       "company": "OKX",
       "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -143,7 +204,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 3,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
@@ -157,7 +218,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 5,
+      "age_days": 6,
       "is_match": true,
       "is_new": true
     },
@@ -171,23 +232,9 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 5,
+      "age_days": 6,
       "is_match": true,
       "is_new": true
-    },
-    {
-      "title": "UX Designer",
-      "company": "Handpicked",
-      "url": "https://www.arbeitnow.nl/jobs/companies/handpicked/ux-designer-rotterdam-184275",
-      "source": "Arbeitnow",
-      "location": "Rotterdam, Zuid-Holland, Nederland",
-      "remote": false,
-      "score": 47,
-      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
-      "is_match": false,
-      "is_new": false
     }
   ]
 }
