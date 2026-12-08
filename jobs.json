@@ -1,44 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-08T03:57:41Z",
+  "updated": "2026-12-08T15:14:54Z",
   "threshold": 60,
   "count": 15,
   "jobs": [
-    {
-      "title": "Mediengestalter (m/w/d) Print & Werbetechnik",
-      "company": "print and more",
-      "url": "https://www.arbeitnow.com/jobs/companies/print-and-more/mediengestalter-print-werbetechnik-neumarkt-in-der-oberpfalz-315395",
-      "source": "Arbeitnow",
-      "location": "Neumarkt in der Oberpfalz",
-      "remote": false,
-      "score": 100,
-      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Junior"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Mediengestalter/Grafikdesigner (m/w/d)",
-      "company": "Bäcker Görtz GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/backer-gortz-gmbh/mediengestalter-grafikdesigner-ludwigshafen-152964",
-      "source": "Arbeitnow",
-      "location": "Ludwigshafen, Rheinland-Pfalz, Deutschland",
-      "remote": false,
-      "score": 87,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Social Media",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -52,7 +17,7 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 10,
+      "age_days": 11,
       "is_match": true,
       "is_new": true
     },
@@ -68,7 +33,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
@@ -84,7 +49,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
@@ -114,7 +79,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 6,
+      "age_days": 7,
       "is_match": true,
       "is_new": true
     },
@@ -131,6 +96,20 @@
         "Social Media"
       ],
       "age_days": 18,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer - Integrations & Flow Studios",
+      "company": "Intermedia",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
+      "source": "RemoteOK",
+      "location": "Europe",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -158,23 +137,37 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 3,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Intermediate Graphic Designer",
-      "company": "Kaseya",
-      "url": "https://jobicy.com/jobs/167955-intermediate-graphic-designer-2",
+      "title": "Visual Designer",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/159605-visual-designer",
       "source": "Jobicy",
-      "location": "Canada",
+      "location": "EMEA",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
       "age_days": 0,
       "is_match": true,
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "title": "UX Designer - Infrastructure",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/159604-ux-designer-infrastructure",
+      "source": "Jobicy",
+      "location": "EMEA",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": false
     },
     {
       "title": "ICT Designer, Remote (US)",
