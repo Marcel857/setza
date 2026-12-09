@@ -1,9 +1,29 @@
 {
   "app": "Setza",
-  "updated": "2026-12-08T15:14:54Z",
+  "updated": "2026-12-09T01:22:45Z",
   "threshold": 60,
-  "count": 15,
+  "count": 16,
   "jobs": [
+    {
+      "title": "Sr. Designer",
+      "company": "Saks Fifth Avenue",
+      "url": "https://himalayas.app/companies/saks-fifth-avenue/jobs/sr-designer?utm_source=api",
+      "source": "Himalayas",
+      "location": "United States",
+      "remote": true,
+      "score": 95,
+      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "tags": [
+        "Packaging/Print",
+        "Branding",
+        "Social Media",
+        "Fotografie",
+        "Junior"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -65,7 +85,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 5,
+      "age_days": 6,
       "is_match": true,
       "is_new": true
     },
@@ -95,7 +115,23 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 18,
+      "age_days": 19,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "UX Designer (f/m/d)",
+      "company": "Zeal Network",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zeal-network/ux-designer-london-492624",
+      "source": "Arbeitnow",
+      "location": "London",
+      "remote": false,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -123,51 +159,41 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Product Designer - Remote",
-      "company": "TermGrid",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
-      "source": "RemoteOK",
-      "location": "US Only",
+      "title": "Product Designer",
+      "company": "Foundry for Good",
+      "url": "https://jobicy.com/jobs/168065-product-designer-9",
+      "source": "Jobicy",
+      "location": "Philippines",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 4,
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Visual Designer",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/159605-visual-designer",
+      "title": "Graphic Designer (In-House)",
+      "company": "Foundry for Good",
+      "url": "https://jobicy.com/jobs/168060-graphic-designer-in-house",
       "source": "Jobicy",
-      "location": "EMEA",
+      "location": "Philippines",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
+      "tags": [
+        "Branding"
+      ],
       "age_days": 0,
       "is_match": true,
-      "is_new": false
-    },
-    {
-      "title": "UX Designer - Infrastructure",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/159604-ux-designer-infrastructure",
-      "source": "Jobicy",
-      "location": "EMEA",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": false
+      "is_new": true
     },
     {
       "title": "ICT Designer, Remote (US)",
@@ -179,7 +205,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -197,7 +223,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 4,
+      "age_days": 5,
       "is_match": true,
       "is_new": true
     },
@@ -211,7 +237,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 6,
+      "age_days": 7,
       "is_match": true,
       "is_new": true
     },
@@ -225,7 +251,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 6,
+      "age_days": 7,
       "is_match": true,
       "is_new": true
     }
