@@ -1,24 +1,22 @@
 {
   "app": "Setza",
-  "updated": "2026-12-09T01:22:45Z",
+  "updated": "2026-12-09T13:11:51Z",
   "threshold": 60,
-  "count": 16,
+  "count": 15,
   "jobs": [
     {
-      "title": "Sr. Designer",
-      "company": "Saks Fifth Avenue",
-      "url": "https://himalayas.app/companies/saks-fifth-avenue/jobs/sr-designer?utm_source=api",
-      "source": "Himalayas",
-      "location": "United States",
-      "remote": true,
-      "score": 95,
-      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "title": "Motion Designer | 3D Artist (m/w/d)",
+      "company": "Light Art Studios GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/light-art-studios-gmbh/motion-designer-3d-artist-hamburg-226521",
+      "source": "Arbeitnow",
+      "location": "Hamburg",
+      "remote": false,
+      "score": 82,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
       "tags": [
         "Packaging/Print",
         "Branding",
-        "Social Media",
-        "Fotografie",
-        "Junior"
+        "Fotografie"
       ],
       "age_days": 0,
       "is_match": true,
@@ -37,7 +35,7 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 11,
+      "age_days": 12,
       "is_match": true,
       "is_new": true
     },
@@ -53,7 +51,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 2,
+      "age_days": 3,
       "is_match": true,
       "is_new": true
     },
@@ -69,7 +67,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 2,
+      "age_days": 3,
       "is_match": true,
       "is_new": true
     },
@@ -99,7 +97,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 7,
+      "age_days": 8,
       "is_match": true,
       "is_new": true
     },
@@ -120,17 +118,29 @@
       "is_new": true
     },
     {
-      "title": "UX Designer (f/m/d)",
-      "company": "Zeal Network",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/zeal-network/ux-designer-london-492624",
+      "title": "2D UI Motion Designer / Spine Animator",
+      "company": "Jobgether",
+      "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/2d-ui-motion-designer-spine-animator-france-296407",
       "source": "Arbeitnow",
-      "location": "London",
+      "location": "France",
       "remote": false,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding"
-      ],
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "2D UI Motion Designer / Spine Animator",
+      "company": "Jobgether",
+      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/2d-ui-motion-designer-spine-animator-switzerland-149334",
+      "source": "Arbeitnow",
+      "location": "Switzerland",
+      "remote": false,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
       "age_days": 0,
       "is_match": true,
       "is_new": true
@@ -145,7 +155,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
@@ -160,38 +170,6 @@
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
       "age_days": 2,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer",
-      "company": "Foundry for Good",
-      "url": "https://jobicy.com/jobs/168065-product-designer-9",
-      "source": "Jobicy",
-      "location": "Philippines",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Graphic Designer (In-House)",
-      "company": "Foundry for Good",
-      "url": "https://jobicy.com/jobs/168060-graphic-designer-in-house",
-      "source": "Jobicy",
-      "location": "Philippines",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
