@@ -1,37 +1,21 @@
 {
   "app": "Setza",
-  "updated": "2026-12-10T04:22:59Z",
+  "updated": "2026-12-10T19:58:45Z",
   "threshold": 60,
   "count": 14,
   "jobs": [
     {
-      "title": "Product Designer",
-      "company": "Cuspai",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cuspai/product-designer-london-302948",
+      "title": "Designer, Brand & Marketing",
+      "company": "Rematiq Gmbh",
+      "url": "https://www.arbeitnow.com/jobs/companies/rematiq-gmbh/designer-brand-marketing-berlin-340858",
       "source": "Arbeitnow",
-      "location": "London, UK",
+      "location": "Berlin",
       "remote": false,
       "score": 87,
       "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
       "tags": [
-        "Packaging/Print"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Blattmacher/in & Grafiker/in",
-      "company": "Complemedia AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/complemedia-ag/blattmacher-in-grafiker-in-st-gallen-132057",
-      "source": "Arbeitnow",
-      "location": "St. Gallen",
-      "remote": false,
-      "score": 82,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
-      "tags": [
         "Packaging/Print",
-        "Social Media",
+        "Branding",
         "Fotografie"
       ],
       "age_days": 0,
@@ -51,7 +35,21 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 12,
+      "age_days": 13,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "UI Designer (m/w/d)",
+      "company": "hubside - Die Recruitingwerkstatt",
+      "url": "https://www.arbeitnow.com/jobs/companies/hubside-die-recruitingwerkstatt/ui-designer-munich-119937",
+      "source": "Arbeitnow",
+      "location": "Munich",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -67,7 +65,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 3,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
@@ -83,7 +81,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 3,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
@@ -99,7 +97,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 7,
+      "age_days": 8,
       "is_match": true,
       "is_new": true
     },
@@ -113,7 +111,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 8,
+      "age_days": 9,
       "is_match": true,
       "is_new": true
     },
@@ -129,7 +127,7 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 20,
+      "age_days": 21,
       "is_match": true,
       "is_new": true
     },
@@ -143,7 +141,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 2,
+      "age_days": 3,
       "is_match": true,
       "is_new": true
     },
@@ -157,7 +155,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 3,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
@@ -171,7 +169,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 2,
+      "age_days": 3,
       "is_match": true,
       "is_new": true
     },
@@ -189,7 +187,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 6,
+      "age_days": 7,
       "is_match": true,
       "is_new": true
     },
@@ -203,7 +201,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 8,
+      "age_days": 9,
       "is_match": true,
       "is_new": true
     },
@@ -217,7 +215,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 8,
+      "age_days": 9,
       "is_match": true,
       "is_new": true
     }
