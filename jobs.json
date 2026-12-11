@@ -1,22 +1,92 @@
 {
   "app": "Setza",
-  "updated": "2026-12-10T19:58:45Z",
+  "updated": "2026-12-11T10:03:07Z",
   "threshold": 60,
-  "count": 14,
+  "count": 18,
   "jobs": [
     {
-      "title": "Designer, Brand & Marketing",
-      "company": "Rematiq Gmbh",
-      "url": "https://www.arbeitnow.com/jobs/companies/rematiq-gmbh/designer-brand-marketing-berlin-340858",
+      "title": "Junior Grafikdesigner/in – Vollzeit (m/w/d)",
+      "company": "Cordes Consulting GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/junior-grafikdesigner-in-vollzeit-hamburg-169306",
       "source": "Arbeitnow",
-      "location": "Berlin",
+      "location": "Hamburg, Hamburg, Deutschland",
+      "remote": false,
+      "score": 100,
+      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Packaging/Print",
+        "Social Media",
+        "Fotografie",
+        "Junior"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Grafikdesigner/in – Vollzeit (m/w/d)",
+      "company": "Cordes Consulting GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/grafikdesigner-in-vollzeit-hamburg-61170",
+      "source": "Arbeitnow",
+      "location": "Hamburg, Hamburg, Deutschland",
       "remote": false,
       "score": 87,
       "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
       "tags": [
         "Packaging/Print",
-        "Branding",
+        "Social Media",
         "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Grafikdesigner/-in – Remote (m/w/d)",
+      "company": "Roman Mayer GmbH Frankfurt",
+      "url": "https://www.arbeitnow.com/jobs/companies/roman-mayer-gmbh-frankfurt/grafikdesigner-in-remote-frankfurt-am-main-12198",
+      "source": "Arbeitnow",
+      "location": "Homeoffice",
+      "remote": true,
+      "score": 87,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Packaging/Print",
+        "Branding",
+        "Social Media",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer, New Grad",
+      "company": "Palantir",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/palantir/product-designer-new-grad-london-united-kingdom-385651",
+      "source": "Arbeitnow",
+      "location": "London, United Kingdom",
+      "remote": false,
+      "score": 82,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "tags": [
+        "Packaging/Print"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "Palantir",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/palantir/product-designer-london-united-kingdom-447148",
+      "source": "Arbeitnow",
+      "location": "London, United Kingdom",
+      "remote": false,
+      "score": 82,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "tags": [
+        "Packaging/Print"
       ],
       "age_days": 0,
       "is_match": true,
@@ -35,16 +105,16 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 13,
+      "age_days": 14,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "UI Designer (m/w/d)",
-      "company": "hubside - Die Recruitingwerkstatt",
-      "url": "https://www.arbeitnow.com/jobs/companies/hubside-die-recruitingwerkstatt/ui-designer-munich-119937",
+      "title": "Med. / Sr. Product Designer - B2B SaaS",
+      "company": "12Build",
+      "url": "https://www.arbeitnow.nl/jobs/companies/12build/med-sr-product-designer-b2b-saas-nijverdal-81292",
       "source": "Arbeitnow",
-      "location": "Munich",
+      "location": "Nijverdal, Overijssel, Nederland",
       "remote": false,
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
@@ -65,7 +135,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 4,
+      "age_days": 5,
       "is_match": true,
       "is_new": true
     },
@@ -81,7 +151,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 4,
+      "age_days": 5,
       "is_match": true,
       "is_new": true
     },
@@ -111,7 +181,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 9,
+      "age_days": 10,
       "is_match": true,
       "is_new": true
     },
@@ -132,25 +202,27 @@
       "is_new": true
     },
     {
+      "title": "Product Designer (m/w/f)",
+      "company": "Glimmer",
+      "url": "https://www.arbeitnow.com/jobs/companies/glimmer/product-designer-berlin-168287",
+      "source": "Arbeitnow",
+      "location": "Berlin",
+      "remote": false,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
       "title": "Product Designer - Integrations & Flow Studios",
       "company": "Intermedia",
       "url": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
       "source": "RemoteOK",
       "location": "Europe",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 3,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Sr. Product Designer",
-      "company": "Tithely",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
-      "source": "RemoteOK",
-      "location": "US Only",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
