@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-12T03:34:06Z",
+  "updated": "2026-12-12T19:13:36Z",
   "threshold": 60,
-  "count": 11,
+  "count": 13,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -17,7 +17,37 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 14,
+      "age_days": 15,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "hyperexponential",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/product-designer-london-54816",
+      "source": "Arbeitnow",
+      "location": "London (hybrid)",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer, Growth",
+      "company": "Anthropic",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -33,7 +63,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 5,
+      "age_days": 6,
       "is_match": true,
       "is_new": true
     },
@@ -49,7 +79,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 5,
+      "age_days": 6,
       "is_match": true,
       "is_new": true
     },
@@ -65,7 +95,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 9,
+      "age_days": 10,
       "is_match": true,
       "is_new": true
     },
@@ -79,7 +109,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 10,
+      "age_days": 11,
       "is_match": true,
       "is_new": true
     },
@@ -95,7 +125,24 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 22,
+      "age_days": 23,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Designer Gráfico",
+      "company": "Trakto",
+      "url": "https://himalayas.app/companies/trakto/jobs/designer-grafico?utm_source=api",
+      "source": "Himalayas",
+      "location": "Brazil",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Branding",
+        "Fotografie"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -109,7 +156,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 4,
+      "age_days": 5,
       "is_match": true,
       "is_new": true
     },
@@ -127,7 +174,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 8,
+      "age_days": 9,
       "is_match": true,
       "is_new": true
     },
@@ -141,7 +188,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 10,
+      "age_days": 11,
       "is_match": true,
       "is_new": true
     },
@@ -155,23 +202,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 10,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Embedded Software Designer",
-      "company": "GradeMatch",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/embedded-software-designer-eindhoven-348082",
-      "source": "Arbeitnow",
-      "location": "Eindhoven, Noord-Brabant, Nederland",
-      "remote": false,
-      "score": 60,
-      "reasons": "Junior/Einsteiger, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Junior"
-      ],
-      "age_days": 0,
+      "age_days": 11,
       "is_match": true,
       "is_new": true
     }
