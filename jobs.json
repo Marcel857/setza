@@ -1,97 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-11T10:03:07Z",
+  "updated": "2026-12-12T03:34:06Z",
   "threshold": 60,
-  "count": 18,
+  "count": 11,
   "jobs": [
-    {
-      "title": "Junior Grafikdesigner/in – Vollzeit (m/w/d)",
-      "company": "Cordes Consulting GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/junior-grafikdesigner-in-vollzeit-hamburg-169306",
-      "source": "Arbeitnow",
-      "location": "Hamburg, Hamburg, Deutschland",
-      "remote": false,
-      "score": 100,
-      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Social Media",
-        "Fotografie",
-        "Junior"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Grafikdesigner/in – Vollzeit (m/w/d)",
-      "company": "Cordes Consulting GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/grafikdesigner-in-vollzeit-hamburg-61170",
-      "source": "Arbeitnow",
-      "location": "Hamburg, Hamburg, Deutschland",
-      "remote": false,
-      "score": 87,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Social Media",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Grafikdesigner/-in – Remote (m/w/d)",
-      "company": "Roman Mayer GmbH Frankfurt",
-      "url": "https://www.arbeitnow.com/jobs/companies/roman-mayer-gmbh-frankfurt/grafikdesigner-in-remote-frankfurt-am-main-12198",
-      "source": "Arbeitnow",
-      "location": "Homeoffice",
-      "remote": true,
-      "score": 87,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Branding",
-        "Social Media",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer, New Grad",
-      "company": "Palantir",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/palantir/product-designer-new-grad-london-united-kingdom-385651",
-      "source": "Arbeitnow",
-      "location": "London, United Kingdom",
-      "remote": false,
-      "score": 82,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
-      "tags": [
-        "Packaging/Print"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer",
-      "company": "Palantir",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/palantir/product-designer-london-united-kingdom-447148",
-      "source": "Arbeitnow",
-      "location": "London, United Kingdom",
-      "remote": false,
-      "score": 82,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
-      "tags": [
-        "Packaging/Print"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -106,20 +18,6 @@
         "Branding"
       ],
       "age_days": 14,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Med. / Sr. Product Designer - B2B SaaS",
-      "company": "12Build",
-      "url": "https://www.arbeitnow.nl/jobs/companies/12build/med-sr-product-designer-b2b-saas-nijverdal-81292",
-      "source": "Arbeitnow",
-      "location": "Nijverdal, Overijssel, Nederland",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -167,7 +65,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 8,
+      "age_days": 9,
       "is_match": true,
       "is_new": true
     },
@@ -197,37 +95,7 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 21,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer (m/w/f)",
-      "company": "Glimmer",
-      "url": "https://www.arbeitnow.com/jobs/companies/glimmer/product-designer-berlin-168287",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": false,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer - Integrations & Flow Studios",
-      "company": "Intermedia",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
-      "source": "RemoteOK",
-      "location": "Europe",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 4,
+      "age_days": 22,
       "is_match": true,
       "is_new": true
     },
@@ -241,7 +109,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 3,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
@@ -259,7 +127,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 7,
+      "age_days": 8,
       "is_match": true,
       "is_new": true
     },
@@ -273,7 +141,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 9,
+      "age_days": 10,
       "is_match": true,
       "is_new": true
     },
@@ -287,7 +155,23 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 9,
+      "age_days": 10,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Embedded Software Designer",
+      "company": "GradeMatch",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/embedded-software-designer-eindhoven-348082",
+      "source": "Arbeitnow",
+      "location": "Eindhoven, Noord-Brabant, Nederland",
+      "remote": false,
+      "score": 60,
+      "reasons": "Junior/Einsteiger, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Junior"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     }
