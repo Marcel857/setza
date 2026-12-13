@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-12T19:13:36Z",
+  "updated": "2026-12-13T08:03:30Z",
   "threshold": 60,
-  "count": 13,
+  "count": 11,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -17,23 +17,7 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 15,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer",
-      "company": "hyperexponential",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/product-designer-london-54816",
-      "source": "Arbeitnow",
-      "location": "London (hybrid)",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 0,
+      "age_days": 16,
       "is_match": true,
       "is_new": true
     },
@@ -63,7 +47,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 6,
+      "age_days": 7,
       "is_match": true,
       "is_new": true
     },
@@ -79,7 +63,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 6,
+      "age_days": 7,
       "is_match": true,
       "is_new": true
     },
@@ -109,7 +93,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 11,
+      "age_days": 12,
       "is_match": true,
       "is_new": true
     },
@@ -126,23 +110,6 @@
         "Social Media"
       ],
       "age_days": 23,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Designer Gráfico",
-      "company": "Trakto",
-      "url": "https://himalayas.app/companies/trakto/jobs/designer-grafico?utm_source=api",
-      "source": "Himalayas",
-      "location": "Brazil",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding",
-        "Fotografie"
-      ],
-      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
