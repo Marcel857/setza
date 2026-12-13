@@ -1,9 +1,28 @@
 {
   "app": "Setza",
-  "updated": "2026-12-13T08:03:30Z",
+  "updated": "2026-12-13T23:58:37Z",
   "threshold": 60,
-  "count": 11,
+  "count": 15,
   "jobs": [
+    {
+      "title": "Mediengestalter (m/w/d) – Webdesign & E-Commerce",
+      "company": "Sectionheroes",
+      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/mediengestalter-webdesign-e-commerce-berlin-71787",
+      "source": "Arbeitnow",
+      "location": "Berlin",
+      "remote": true,
+      "score": 87,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Packaging/Print",
+        "Branding",
+        "Social Media",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -22,6 +41,40 @@
       "is_new": true
     },
     {
+      "title": "Motion & Graphic Designer (f/m/x)",
+      "company": "Patronus",
+      "url": "https://www.arbeitnow.com/jobs/companies/patronus/motion-graphic-designer-berlin-89300",
+      "source": "Arbeitnow",
+      "location": "Berlin",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Gehalt angegeben",
+      "tags": [
+        "Packaging/Print",
+        "Branding",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "UX/UI Designer (m/w/d) – E-Commerce & CRO",
+      "company": "Sectionheroes",
+      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-348584",
+      "source": "Arbeitnow",
+      "location": "Berlin",
+      "remote": true,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
       "title": "Product Designer, Growth",
       "company": "Anthropic",
       "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -31,7 +84,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -79,7 +132,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 10,
+      "age_days": 11,
       "is_match": true,
       "is_new": true
     },
@@ -109,7 +162,23 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 23,
+      "age_days": 24,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer, Terminal",
+      "company": "Stripe",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -123,7 +192,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 5,
+      "age_days": 6,
       "is_match": true,
       "is_new": true
     },
@@ -141,7 +210,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 9,
+      "age_days": 10,
       "is_match": true,
       "is_new": true
     },
@@ -155,7 +224,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 11,
+      "age_days": 12,
       "is_match": true,
       "is_new": true
     },
@@ -169,7 +238,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 11,
+      "age_days": 12,
       "is_match": true,
       "is_new": true
     }
