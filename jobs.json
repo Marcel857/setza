@@ -1,28 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-13T23:58:37Z",
+  "updated": "2026-12-14T13:26:41Z",
   "threshold": 60,
-  "count": 15,
+  "count": 13,
   "jobs": [
-    {
-      "title": "Mediengestalter (m/w/d) – Webdesign & E-Commerce",
-      "company": "Sectionheroes",
-      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/mediengestalter-webdesign-e-commerce-berlin-71787",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": true,
-      "score": 87,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Branding",
-        "Social Media",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -36,41 +17,7 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 16,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Motion & Graphic Designer (f/m/x)",
-      "company": "Patronus",
-      "url": "https://www.arbeitnow.com/jobs/companies/patronus/motion-graphic-designer-berlin-89300",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Branding",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "UX/UI Designer (m/w/d) – E-Commerce & CRO",
-      "company": "Sectionheroes",
-      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-348584",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": true,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 0,
+      "age_days": 17,
       "is_match": true,
       "is_new": true
     },
@@ -100,7 +47,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 7,
+      "age_days": 8,
       "is_match": true,
       "is_new": true
     },
@@ -116,7 +63,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 7,
+      "age_days": 8,
       "is_match": true,
       "is_new": true
     },
@@ -146,7 +93,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 12,
+      "age_days": 13,
       "is_match": true,
       "is_new": true
     },
@@ -163,6 +110,20 @@
         "Social Media"
       ],
       "age_days": 24,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "Gather AI",
+      "url": "https://jobicy.com/jobs/162056-product-designer-3",
+      "source": "Jobicy",
+      "location": "USA",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
