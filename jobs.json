@@ -1,26 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-15T10:56:10Z",
+  "updated": "2026-12-16T04:56:12Z",
   "threshold": 60,
-  "count": 16,
+  "count": 11,
   "jobs": [
-    {
-      "title": "Grafikdesigner (m/w/x)",
-      "company": "Deutscher BundeswehrVerband e.V.",
-      "url": "https://www.arbeitnow.com/jobs/companies/deutscher-bundeswehrverband-ev/grafikdesigner-berlin-bgst-352645",
-      "source": "Arbeitnow",
-      "location": "Berlin BGSt",
-      "remote": false,
-      "score": 87,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Social Media"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -35,20 +18,6 @@
         "Branding"
       ],
       "age_days": 18,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer",
-      "company": "PowerUs Talent Team",
-      "url": "https://www.arbeitnow.com/jobs/companies/powerus-talent-team/product-designer-berlin-440314",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -96,7 +65,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 12,
+      "age_days": 13,
       "is_match": true,
       "is_new": true
     },
@@ -126,22 +95,20 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 25,
+      "age_days": 26,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Sr. Brand Designer",
-      "company": "OKX",
-      "url": "https://jobicy.com/jobs/169093-sr-brand-designer",
+      "title": "Mechanical / BIM Designer",
+      "company": "Armada",
+      "url": "https://jobicy.com/jobs/169187-mechanical-bim-designer",
       "source": "Jobicy",
       "location": "USA",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding"
-      ],
+      "tags": [],
       "age_days": 0,
       "is_match": true,
       "is_new": true
@@ -158,7 +125,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
@@ -172,7 +139,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 7,
+      "age_days": 8,
       "is_match": true,
       "is_new": true
     },
@@ -190,63 +157,19 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 11,
+      "age_days": 12,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Product Designer",
-      "company": "Allica Bank",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/product-designer-london-431689",
+      "title": "Product Designer- Cloud",
+      "company": "Mendix",
+      "url": "https://www.arbeitnow.nl/jobs/companies/mendix/product-designer-cloud-rotterdam-140000",
       "source": "Arbeitnow",
-      "location": "London Office",
-      "remote": false,
-      "score": 52,
-      "reasons": "Design-Fokus, Packaging/Print, Deutsch ausreichend",
-      "tags": [
-        "Packaging/Print"
-      ],
-      "age_days": 0,
-      "is_match": false,
-      "is_new": false
-    },
-    {
-      "title": "UX/UI Designer (H/F)",
-      "company": "WINAMAX",
-      "url": "https://www.arbeitnow.fr/jobs/companies/winamax/ux-ui-designer-h-f-paris-77910",
-      "source": "Arbeitnow",
-      "location": "Paris",
+      "location": "Rotterdam",
       "remote": false,
       "score": 47,
       "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
-      "is_match": false,
-      "is_new": false
-    },
-    {
-      "title": "STAGE - UX/UI Designer (H/F)",
-      "company": "WINAMAX",
-      "url": "https://www.arbeitnow.fr/jobs/companies/winamax/stage-ux-ui-designer-h-f-paris-216548",
-      "source": "Arbeitnow",
-      "location": "Paris",
-      "remote": false,
-      "score": 47,
-      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
-      "is_match": false,
-      "is_new": false
-    },
-    {
-      "title": "Product Designer",
-      "company": "Twelve",
-      "url": "https://www.arbeitnow.nl/jobs/companies/twelve/product-designer-amsterdam-hybrid-461503",
-      "source": "Arbeitnow",
-      "location": "Amsterdam (hybrid)",
-      "remote": false,
-      "score": 37,
-      "reasons": "Design-Fokus, Gehalt angegeben",
       "tags": [],
       "age_days": 0,
       "is_match": false,
