@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-16T04:56:12Z",
+  "updated": "2026-12-16T15:47:41Z",
   "threshold": 60,
-  "count": 11,
+  "count": 12,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -17,7 +17,7 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 18,
+      "age_days": 19,
       "is_match": true,
       "is_new": true
     },
@@ -33,7 +33,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 9,
+      "age_days": 10,
       "is_match": true,
       "is_new": true
     },
@@ -49,7 +49,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 9,
+      "age_days": 10,
       "is_match": true,
       "is_new": true
     },
@@ -79,7 +79,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 14,
+      "age_days": 15,
       "is_match": true,
       "is_new": true
     },
@@ -100,16 +100,20 @@
       "is_new": true
     },
     {
-      "title": "Mechanical / BIM Designer",
-      "company": "Armada",
-      "url": "https://jobicy.com/jobs/169187-mechanical-bim-designer",
-      "source": "Jobicy",
-      "location": "USA",
+      "title": "Hefty (WoW Forever) â Artist / Graphic Designer",
+      "company": "GAMURS Group",
+      "url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982",
+      "source": "RemoteOK",
+      "location": "Oceania",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
+      "tags": [
+        "Branding",
+        "Social Media",
+        "Fotografie"
+      ],
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -162,18 +166,40 @@
       "is_new": true
     },
     {
-      "title": "Product Designer- Cloud",
-      "company": "Mendix",
-      "url": "https://www.arbeitnow.nl/jobs/companies/mendix/product-designer-cloud-rotterdam-140000",
+      "title": "Graduate Digital Designer",
+      "company": "Quantum",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/graduate-digital-designer-london-82213",
       "source": "Arbeitnow",
-      "location": "Rotterdam",
+      "location": "London",
       "remote": false,
-      "score": 47,
-      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
+      "score": 60,
+      "reasons": "Junior/Einsteiger, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding",
+        "Fotografie",
+        "Junior"
+      ],
       "age_days": 0,
-      "is_match": false,
-      "is_new": false
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Digital Designer",
+      "company": "Quantum",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/digital-designer-london-444823",
+      "source": "Arbeitnow",
+      "location": "London",
+      "remote": false,
+      "score": 60,
+      "reasons": "Junior/Einsteiger, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding",
+        "Fotografie",
+        "Junior"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
     }
   ]
 }
