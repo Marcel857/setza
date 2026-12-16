@@ -1,6 +1,6 @@
 {
   "app": "Setza",
-  "updated": "2026-12-16T15:47:41Z",
+  "updated": "2026-12-16T22:52:15Z",
   "threshold": 60,
   "count": 12,
   "jobs": [
@@ -65,7 +65,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 13,
+      "age_days": 14,
       "is_match": true,
       "is_new": true
     },
@@ -95,7 +95,7 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 26,
+      "age_days": 27,
       "is_match": true,
       "is_new": true
     },
@@ -118,6 +118,23 @@
       "is_new": true
     },
     {
+      "title": "Motion Designer / Animator - Advertising Creatives",
+      "company": "Numrah",
+      "url": "https://himalayas.app/companies/numrah/jobs/motion-designer-animator-advertising-creatives?utm_source=api",
+      "source": "Himalayas",
+      "location": "",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Social Media",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
       "title": "Product Designer, Terminal",
       "company": "Stripe",
       "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -129,7 +146,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 2,
+      "age_days": 3,
       "is_match": true,
       "is_new": true
     },
@@ -143,7 +160,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 8,
+      "age_days": 9,
       "is_match": true,
       "is_new": true
     },
@@ -161,45 +178,23 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 12,
+      "age_days": 13,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Graduate Digital Designer",
-      "company": "Quantum",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/graduate-digital-designer-london-82213",
+      "title": "Product Design",
+      "company": "Axle Careers",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/product-design-london-281985",
       "source": "Arbeitnow",
       "location": "London",
       "remote": false,
-      "score": 60,
-      "reasons": "Junior/Einsteiger, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding",
-        "Fotografie",
-        "Junior"
-      ],
+      "score": 47,
+      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
       "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Digital Designer",
-      "company": "Quantum",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/digital-designer-london-444823",
-      "source": "Arbeitnow",
-      "location": "London",
-      "remote": false,
-      "score": 60,
-      "reasons": "Junior/Einsteiger, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding",
-        "Fotografie",
-        "Junior"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
+      "is_match": false,
+      "is_new": false
     }
   ]
 }
