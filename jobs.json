@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-17T20:24:35Z",
+  "updated": "2026-12-17T23:45:18Z",
   "threshold": 60,
-  "count": 12,
+  "count": 13,
   "jobs": [
     {
       "title": "UX Product Designer",
@@ -148,6 +148,20 @@
         "Fotografie"
       ],
       "age_days": 2,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "Tithely",
+      "url": "https://weworkremotely.com/remote-jobs/tithely-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "source": "WeWorkRemotely",
+      "location": "USA Only",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
