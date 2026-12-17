@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-17T02:58:32Z",
+  "updated": "2026-12-17T09:28:07Z",
   "threshold": 60,
-  "count": 10,
+  "count": 14,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -17,7 +17,49 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 19,
+      "age_days": 20,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Forward Deployed Product Designer",
+      "company": "Banyansoftware",
+      "url": "https://www.arbeitnow.com/jobs/companies/banyansoftware/forward-deployed-product-designer-80126",
+      "source": "Arbeitnow",
+      "location": "",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Forward Deployed Product Designer",
+      "company": "Banyansoftware",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/banyansoftware/forward-deployed-product-designer-165004",
+      "source": "Arbeitnow",
+      "location": "",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Forward Deployed Product Designer",
+      "company": "Banyansoftware",
+      "url": "https://www.arbeitnow.nl/jobs/companies/banyansoftware/forward-deployed-product-designer-160250",
+      "source": "Arbeitnow",
+      "location": "",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -33,7 +75,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 10,
+      "age_days": 11,
       "is_match": true,
       "is_new": true
     },
@@ -49,7 +91,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 10,
+      "age_days": 11,
       "is_match": true,
       "is_new": true
     },
@@ -79,7 +121,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 15,
+      "age_days": 16,
       "is_match": true,
       "is_new": true
     },
@@ -113,7 +155,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
@@ -164,6 +206,20 @@
       "age_days": 13,
       "is_match": true,
       "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "Conduct",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/conduct/product-designer-london-183263",
+      "source": "Arbeitnow",
+      "location": "London, UK",
+      "remote": false,
+      "score": 42,
+      "reasons": "Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": false,
+      "is_new": false
     }
   ]
 }
