@@ -1,9 +1,43 @@
 {
   "app": "Setza",
-  "updated": "2026-12-17T09:28:07Z",
+  "updated": "2026-12-17T15:58:26Z",
   "threshold": 60,
   "count": 14,
   "jobs": [
+    {
+      "title": "Junior Designer",
+      "company": "Acrylicize",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/acrylicize/junior-designer-london-12182",
+      "source": "Arbeitnow",
+      "location": "London",
+      "remote": false,
+      "score": 90,
+      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding",
+        "Fotografie",
+        "Junior"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "UX Product Designer",
+      "company": "Attendi",
+      "url": "https://www.arbeitnow.nl/jobs/companies/attendi/ux-product-designer-amsterdam-255044",
+      "source": "Arbeitnow",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "remote": false,
+      "score": 87,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Packaging/Print"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -22,25 +56,11 @@
       "is_new": true
     },
     {
-      "title": "Forward Deployed Product Designer",
-      "company": "Banyansoftware",
-      "url": "https://www.arbeitnow.com/jobs/companies/banyansoftware/forward-deployed-product-designer-80126",
+      "title": "UX/UI Designer (w/m/d)",
+      "company": "NDI - Neue Deutsche Infrastruktur GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/ux-ui-designer-berlin-448907",
       "source": "Arbeitnow",
-      "location": "",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Forward Deployed Product Designer",
-      "company": "Banyansoftware",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/banyansoftware/forward-deployed-product-designer-165004",
-      "source": "Arbeitnow",
-      "location": "",
+      "location": "Berlin",
       "remote": false,
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
@@ -206,20 +226,6 @@
       "age_days": 13,
       "is_match": true,
       "is_new": true
-    },
-    {
-      "title": "Product Designer",
-      "company": "Conduct",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/conduct/product-designer-london-183263",
-      "source": "Arbeitnow",
-      "location": "London, UK",
-      "remote": false,
-      "score": 42,
-      "reasons": "Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": false,
-      "is_new": false
     }
   ]
 }
