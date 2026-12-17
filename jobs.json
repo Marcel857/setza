@@ -1,27 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-17T15:58:26Z",
+  "updated": "2026-12-17T20:24:35Z",
   "threshold": 60,
-  "count": 14,
+  "count": 12,
   "jobs": [
-    {
-      "title": "Junior Designer",
-      "company": "Acrylicize",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/acrylicize/junior-designer-london-12182",
-      "source": "Arbeitnow",
-      "location": "London",
-      "remote": false,
-      "score": 90,
-      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding",
-        "Fotografie",
-        "Junior"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "UX Product Designer",
       "company": "Attendi",
@@ -52,34 +34,6 @@
         "Branding"
       ],
       "age_days": 20,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "UX/UI Designer (w/m/d)",
-      "company": "NDI - Neue Deutsche Infrastruktur GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/ux-ui-designer-berlin-448907",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Forward Deployed Product Designer",
-      "company": "Banyansoftware",
-      "url": "https://www.arbeitnow.nl/jobs/companies/banyansoftware/forward-deployed-product-designer-160250",
-      "source": "Arbeitnow",
-      "location": "",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -127,7 +81,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 14,
+      "age_days": 15,
       "is_match": true,
       "is_new": true
     },
@@ -157,7 +111,25 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 27,
+      "age_days": 28,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "UI/UX & Communication Designer (AI-Native, Design & Code) (m/f/d)",
+      "company": "ZAUBAR",
+      "url": "https://www.arbeitnow.com/jobs/companies/zaubar/ui-ux-communication-designer-ai-native-design-code-berlin-257938",
+      "source": "Arbeitnow",
+      "location": "Berlin",
+      "remote": false,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Branding",
+        "Social Media",
+        "Fotografie"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -191,7 +163,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 3,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
@@ -205,7 +177,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 9,
+      "age_days": 10,
       "is_match": true,
       "is_new": true
     },
@@ -223,7 +195,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 13,
+      "age_days": 14,
       "is_match": true,
       "is_new": true
     }
