@@ -1,27 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-18T16:25:41Z",
+  "updated": "2026-12-18T20:42:25Z",
   "threshold": 60,
-  "count": 16,
+  "count": 14,
   "jobs": [
-    {
-      "title": "Brand Visual & Performance Designer [all genders]",
-      "company": "yummy",
-      "url": "https://www.arbeitnow.com/jobs/companies/yummy/brand-visual-performance-designer-all-genders-munich-211866",
-      "source": "Arbeitnow",
-      "location": "Munich",
-      "remote": false,
-      "score": 82,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
-      "tags": [
-        "Packaging/Print",
-        "Branding",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -36,36 +18,6 @@
         "Branding"
       ],
       "age_days": 21,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Designer für Branding und Onlineshops (m/w/d)",
-      "company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
-      "url": "https://www.arbeitnow.com/jobs/companies/uplifts-gmbh-shopify-cro-agentur/designer-fur-branding-und-onlineshops-dusseldorf-352147",
-      "source": "Arbeitnow",
-      "location": "Düsseldorf",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer - Marketplace",
-      "company": "Clearscoretechnologylimited",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/product-designer-marketplace-london-273721",
-      "source": "Arbeitnow",
-      "location": "London",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -113,7 +65,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 15,
+      "age_days": 16,
       "is_match": true,
       "is_new": true
     },
@@ -143,7 +95,7 @@
       "tags": [
         "Social Media"
       ],
-      "age_days": 28,
+      "age_days": 29,
       "is_match": true,
       "is_new": true
     },
@@ -162,6 +114,20 @@
         "Fotografie"
       ],
       "age_days": 3,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "KodeKloud",
+      "url": "https://himalayas.app/companies/kodekloud/jobs/product-designer?utm_source=api",
+      "source": "Himalayas",
+      "location": "India",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -219,7 +185,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 4,
+      "age_days": 5,
       "is_match": true,
       "is_new": true
     },
@@ -233,7 +199,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 10,
+      "age_days": 11,
       "is_match": true,
       "is_new": true
     },
@@ -251,7 +217,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 14,
+      "age_days": 15,
       "is_match": true,
       "is_new": true
     }
