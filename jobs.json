@@ -1,25 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-17T23:45:18Z",
+  "updated": "2026-12-18T03:47:39Z",
   "threshold": 60,
   "count": 13,
   "jobs": [
-    {
-      "title": "UX Product Designer",
-      "company": "Attendi",
-      "url": "https://www.arbeitnow.nl/jobs/companies/attendi/ux-product-designer-amsterdam-255044",
-      "source": "Arbeitnow",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "remote": false,
-      "score": 87,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -212,6 +196,23 @@
       "age_days": 14,
       "is_match": true,
       "is_new": true
+    },
+    {
+      "title": "Product Experience Designer (UX)",
+      "company": "Conveo",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/conveo/product-experience-designer-ux-london-37349",
+      "source": "Arbeitnow",
+      "location": "London",
+      "remote": false,
+      "score": 52,
+      "reasons": "Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "tags": [
+        "Packaging/Print",
+        "Branding"
+      ],
+      "age_days": 0,
+      "is_match": false,
+      "is_new": false
     }
   ]
 }
