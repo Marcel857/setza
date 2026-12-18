@@ -1,9 +1,27 @@
 {
   "app": "Setza",
-  "updated": "2026-12-18T10:17:34Z",
+  "updated": "2026-12-18T16:25:41Z",
   "threshold": 60,
-  "count": 11,
+  "count": 16,
   "jobs": [
+    {
+      "title": "Brand Visual & Performance Designer [all genders]",
+      "company": "yummy",
+      "url": "https://www.arbeitnow.com/jobs/companies/yummy/brand-visual-performance-designer-all-genders-munich-211866",
+      "source": "Arbeitnow",
+      "location": "Munich",
+      "remote": false,
+      "score": 82,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "tags": [
+        "Packaging/Print",
+        "Branding",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -18,6 +36,36 @@
         "Branding"
       ],
       "age_days": 21,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Designer für Branding und Onlineshops (m/w/d)",
+      "company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
+      "url": "https://www.arbeitnow.com/jobs/companies/uplifts-gmbh-shopify-cro-agentur/designer-fur-branding-und-onlineshops-dusseldorf-352147",
+      "source": "Arbeitnow",
+      "location": "Düsseldorf",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer - Marketplace",
+      "company": "Clearscoretechnologylimited",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/product-designer-marketplace-london-273721",
+      "source": "Arbeitnow",
+      "location": "London",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -100,24 +148,6 @@
       "is_new": true
     },
     {
-      "title": "UI/UX & Communication Designer (AI-Native, Design & Code) (m/f/d)",
-      "company": "ZAUBAR",
-      "url": "https://www.arbeitnow.com/jobs/companies/zaubar/ui-ux-communication-designer-ai-native-design-code-berlin-257938",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": false,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding",
-        "Social Media",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
       "title": "Hefty (WoW Forever) â Artist / Graphic Designer",
       "company": "GAMURS Group",
       "url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982",
@@ -132,6 +162,48 @@
         "Fotografie"
       ],
       "age_days": 3,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Collaborative L&D Specialist (Instructional Designer)",
+      "company": "Laminar Projects",
+      "url": "https://jobicy.com/jobs/169873-collaborative-l-d-specialist-instructional-designer",
+      "source": "Jobicy",
+      "location": "Czechia,  Hungary,  Poland,  Romania,  Slovakia",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer, Scheduling",
+      "company": "TeamSnap",
+      "url": "https://jobicy.com/jobs/169785-product-designer-scheduling",
+      "source": "Jobicy",
+      "location": "USA",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Forward Deployed Product Designer",
+      "company": "Banyan Software",
+      "url": "https://jobicy.com/jobs/169764-forward-deployed-product-designer",
+      "source": "Jobicy",
+      "location": "Belgium,  Germany,  Netherlands,  UK,  USA",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
