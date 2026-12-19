@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-19T05:34:02Z",
+  "updated": "2026-12-19T11:26:06Z",
   "threshold": 60,
-  "count": 14,
+  "count": 10,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -17,24 +17,7 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 21,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Brand Designer Social Media",
-      "company": "Pennylane SAS",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/brand-designer-social-media-paris-449661",
-      "source": "Arbeitnow",
-      "location": "Paris offices",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding",
-        "Social Media"
-      ],
-      "age_days": 0,
+      "age_days": 22,
       "is_match": true,
       "is_new": true
     },
@@ -50,7 +33,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 12,
+      "age_days": 13,
       "is_match": true,
       "is_new": true
     },
@@ -66,7 +49,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 12,
+      "age_days": 13,
       "is_match": true,
       "is_new": true
     },
@@ -96,7 +79,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 17,
+      "age_days": 18,
       "is_match": true,
       "is_new": true
     },
@@ -130,49 +113,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 3,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Collaborative L&D Specialist (Instructional Designer)",
-      "company": "Laminar Projects",
-      "url": "https://jobicy.com/jobs/169873-collaborative-l-d-specialist-instructional-designer",
-      "source": "Jobicy",
-      "location": "Czechia,  Hungary,  Poland,  Romania,  Slovakia",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer, Scheduling",
-      "company": "TeamSnap",
-      "url": "https://jobicy.com/jobs/169785-product-designer-scheduling",
-      "source": "Jobicy",
-      "location": "USA",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Forward Deployed Product Designer",
-      "company": "Banyan Software",
-      "url": "https://jobicy.com/jobs/169764-forward-deployed-product-designer",
-      "source": "Jobicy",
-      "location": "Belgium,  Germany,  Netherlands,  UK,  USA",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
