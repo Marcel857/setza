@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-18T20:42:25Z",
+  "updated": "2026-12-19T00:04:21Z",
   "threshold": 60,
-  "count": 14,
+  "count": 15,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -18,6 +18,23 @@
         "Branding"
       ],
       "age_days": 21,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Brand Designer Social Media",
+      "company": "Pennylane SAS",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/brand-designer-social-media-paris-449661",
+      "source": "Arbeitnow",
+      "location": "Paris offices",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding",
+        "Social Media"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -118,11 +135,11 @@
       "is_new": true
     },
     {
-      "title": "Product Designer",
-      "company": "KodeKloud",
-      "url": "https://himalayas.app/companies/kodekloud/jobs/product-designer?utm_source=api",
+      "title": "Designer Instrucional - PJ",
+      "company": "LIV - Laboratório Inteligência de Vida",
+      "url": "https://himalayas.app/companies/liv-laboratorio-inteligencia-de-vida/jobs/designer-instrucional-pj?utm_source=api",
       "source": "Himalayas",
-      "location": "India",
+      "location": "Brazil",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
