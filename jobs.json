@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-19T00:04:21Z",
+  "updated": "2026-12-19T05:34:02Z",
   "threshold": 60,
-  "count": 15,
+  "count": 14,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -131,20 +131,6 @@
         "Fotografie"
       ],
       "age_days": 3,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Designer Instrucional - PJ",
-      "company": "LIV - Laboratório Inteligência de Vida",
-      "url": "https://himalayas.app/companies/liv-laboratorio-inteligencia-de-vida/jobs/designer-instrucional-pj?utm_source=api",
-      "source": "Himalayas",
-      "location": "Brazil",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
