@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-19T19:40:50Z",
+  "updated": "2026-12-19T22:44:27Z",
   "threshold": 60,
-  "count": 10,
+  "count": 9,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -18,23 +18,6 @@
         "Branding"
       ],
       "age_days": 22,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Digital Learning Designer",
-      "company": "InterVarsity",
-      "url": "https://himalayas.app/companies/intervarsity/jobs/digital-learning-designer?utm_source=api",
-      "source": "Himalayas",
-      "location": "United States",
-      "remote": true,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding",
-        "Fotografie"
-      ],
-      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
