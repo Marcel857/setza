@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-20T01:39:15Z",
+  "updated": "2026-12-20T07:32:21Z",
   "threshold": 60,
-  "count": 9,
+  "count": 11,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -17,7 +17,39 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 22,
+      "age_days": 23,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "Knowunity GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/knowunity-gmbh/product-designer-berlin-183061",
+      "source": "Arbeitnow",
+      "location": "Berlin",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "Parallel",
+      "url": "https://www.arbeitnow.fr/jobs/companies/parallel/product-designer-paris-129513",
+      "source": "Arbeitnow",
+      "location": "Paris",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -33,7 +65,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 13,
+      "age_days": 14,
       "is_match": true,
       "is_new": true
     },
@@ -49,7 +81,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 13,
+      "age_days": 14,
       "is_match": true,
       "is_new": true
     },
@@ -79,25 +111,21 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 18,
+      "age_days": 19,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Hefty (WoW Forever) â Artist / Graphic Designer",
-      "company": "GAMURS Group",
-      "url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982",
-      "source": "RemoteOK",
-      "location": "Oceania",
+      "title": "UI Designer - AI Neobank App",
+      "company": "BJAK",
+      "url": "https://jobicy.com/jobs/163237-ui-designer-ai-neobank-app",
+      "source": "Jobicy",
+      "location": "Germany",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding",
-        "Social Media",
-        "Fotografie"
-      ],
-      "age_days": 4,
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
