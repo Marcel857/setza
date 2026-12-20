@@ -1,27 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-20T14:01:23Z",
+  "updated": "2026-12-20T18:41:35Z",
   "threshold": 60,
-  "count": 13,
+  "count": 12,
   "jobs": [
-    {
-      "title": "Sr. Motion Designer",
-      "company": "Vibrant Emotional Health",
-      "url": "https://himalayas.app/companies/vibrant-emotional-health/jobs/sr-motion-designer?utm_source=api",
-      "source": "Himalayas",
-      "location": "United States",
-      "remote": true,
-      "score": 87,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Branding",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -41,22 +23,6 @@
     },
     {
       "title": "Product Designer",
-      "company": "Knowunity GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/knowunity-gmbh/product-designer-berlin-183061",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer",
       "company": "Parallel",
       "url": "https://www.arbeitnow.fr/jobs/companies/parallel/product-designer-paris-129513",
       "source": "Arbeitnow",
@@ -66,6 +32,41 @@
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [
         "Branding"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Social Media & Content Creator (Graphic Design + Video Editing)",
+      "company": "HireBoost",
+      "url": "https://himalayas.app/companies/hireboost/jobs/social-media-content-creator-graphic-design-video-editing?utm_source=api",
+      "source": "Himalayas",
+      "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "remote": true,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding",
+        "Social Media",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Motion Designer",
+      "company": "garden3d",
+      "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "source": "WeWorkRemotely",
+      "location": "Anywhere in the World",
+      "remote": true,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding",
+        "Fotografie"
       ],
       "age_days": 0,
       "is_match": true,
@@ -115,7 +116,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 17,
+      "age_days": 18,
       "is_match": true,
       "is_new": true
     },
@@ -134,15 +135,17 @@
       "is_new": true
     },
     {
-      "title": "Product Designer (AI Native)",
-      "company": "Pika",
-      "url": "https://jobicy.com/jobs/170065-product-designer-ai-native",
+      "title": "Brand Designer, Marketing (Contract)",
+      "company": "Intro",
+      "url": "https://jobicy.com/jobs/170194-brand-designer-marketing-contract",
       "source": "Jobicy",
       "location": "USA",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
+      "tags": [
+        "Branding"
+      ],
       "age_days": 0,
       "is_match": true,
       "is_new": true
@@ -159,7 +162,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 6,
+      "age_days": 7,
       "is_match": true,
       "is_new": true
     },
@@ -173,7 +176,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 12,
+      "age_days": 13,
       "is_match": true,
       "is_new": true
     },
@@ -191,27 +194,9 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 16,
+      "age_days": 17,
       "is_match": true,
       "is_new": true
-    },
-    {
-      "title": "Visual Designer",
-      "company": "Strava",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/strava/visual-designer-london-132631",
-      "source": "Arbeitnow",
-      "location": "Strava London",
-      "remote": false,
-      "score": 52,
-      "reasons": "Design-Fokus, Packaging/Print, Deutsch ausreichend",
-      "tags": [
-        "Packaging/Print",
-        "Branding",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": false,
-      "is_new": false
     }
   ]
 }
