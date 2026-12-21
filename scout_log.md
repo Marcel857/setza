@@ -1670,3 +1670,4 @@
 | 2026-12-20 22:05 | Arbeitnow+Remotive+RemoteOK+Himalayas+Jobicy+WeWorkRemotely+WorkingNomads | 561 | 11 | 0 |  |
 | 2026-12-21 01:26 | Arbeitnow+Remotive+RemoteOK+Himalayas+Jobicy+WeWorkRemotely+WorkingNomads | 561 | 11 | 0 |  |
 | 2026-12-21 07:38 | Arbeitnow+Remotive+RemoteOK+Himalayas+Jobicy+WeWorkRemotely+WorkingNomads | 561 | 10 | 0 |  |
+| 2026-12-21 17:30 | Arbeitnow+Remotive+RemoteOK+Himalayas+Jobicy+WeWorkRemotely+WorkingNomads | 556 | 12 | 0 |  |

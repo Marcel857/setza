@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-21T07:38:15Z",
+  "updated": "2026-12-21T17:30:52Z",
   "threshold": 60,
-  "count": 10,
+  "count": 12,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -22,6 +22,22 @@
       "is_new": true
     },
     {
+      "title": "Product Designer (UX/UI)",
+      "company": "Wellis",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wellis/product-designer-ux-ui-rotterdam-438629",
+      "source": "Arbeitnow",
+      "location": "Rotterdam, Zuid-Holland, Netherlands",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
       "title": "Motion Designer",
       "company": "garden3d",
       "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -34,7 +50,7 @@
         "Branding",
         "Fotografie"
       ],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -97,6 +113,22 @@
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
       "age_days": 20,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "UX Designer (f/m/d)",
+      "company": "Zeal Network",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zeal-network/ux-designer-besthorpe-154035",
+      "source": "Arbeitnow",
+      "location": "Besthorpe",
+      "remote": false,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
