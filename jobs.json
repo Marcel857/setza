@@ -1,25 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-21T01:26:01Z",
+  "updated": "2026-12-21T07:38:15Z",
   "threshold": 60,
-  "count": 11,
+  "count": 10,
   "jobs": [
-    {
-      "title": "Junior Instructional Designer",
-      "company": "TransPerfect",
-      "url": "https://himalayas.app/companies/transperfect/jobs/junior-instructional-designer?utm_source=api",
-      "source": "Himalayas",
-      "location": "India",
-      "remote": true,
-      "score": 85,
-      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Junior"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -33,7 +17,7 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 23,
+      "age_days": 24,
       "is_match": true,
       "is_new": true
     },
@@ -66,7 +50,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 14,
+      "age_days": 15,
       "is_match": true,
       "is_new": true
     },
@@ -82,7 +66,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 14,
+      "age_days": 15,
       "is_match": true,
       "is_new": true
     },
@@ -112,22 +96,20 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 19,
+      "age_days": 20,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Brand Designer, Marketing (Contract)",
-      "company": "Intro",
-      "url": "https://jobicy.com/jobs/170194-brand-designer-marketing-contract",
-      "source": "Jobicy",
-      "location": "USA",
-      "remote": true,
+      "title": "Product​ Designer​​ (EMEA)",
+      "company": "Monday.com",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/product-designer-emea-london-202103",
+      "source": "Arbeitnow",
+      "location": "London",
+      "remote": false,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding"
-      ],
+      "tags": [],
       "age_days": 0,
       "is_match": true,
       "is_new": true
