@@ -1,62 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-22T14:29:20Z",
+  "updated": "2026-12-22T20:29:41Z",
   "threshold": 60,
-  "count": 17,
+  "count": 12,
   "jobs": [
-    {
-      "title": "Service Designer:in (w/d/m)",
-      "company": "WEBUILDAI GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/webuildai-gmbh/service-designerin-cologne-17669",
-      "source": "Arbeitnow",
-      "location": "Cologne",
-      "remote": false,
-      "score": 87,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Mediengestalter (m/w/d) – Webdesign & E-Commerce",
-      "company": "Sectionheroes",
-      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/mediengestalter-webdesign-e-commerce-berlin-297646",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": true,
-      "score": 87,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Branding",
-        "Social Media",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Stage Graphic Designer H/F",
-      "company": "Meteoria",
-      "url": "https://www.arbeitnow.fr/jobs/companies/meteoria/stage-graphic-designer-h-f-marseille-45868",
-      "source": "Arbeitnow",
-      "location": "Marseille, Provence-Alpes-Côte d'Azur, France",
-      "remote": false,
-      "score": 87,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Branding",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -75,38 +22,6 @@
       "is_new": true
     },
     {
-      "title": "UX/UI Designer (m/w/d) – E-Commerce & CRO",
-      "company": "Sectionheroes",
-      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-95675",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": true,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer (UX/UI)",
-      "company": "Wellis",
-      "url": "https://www.arbeitnow.nl/jobs/companies/wellis/product-designer-ux-ui-rotterdam-438629",
-      "source": "Arbeitnow",
-      "location": "Rotterdam, Zuid-Holland, Netherlands",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Fotografie"
-      ],
-      "age_days": 1,
-      "is_match": true,
-      "is_new": true
-    },
-    {
       "title": "Motion Designer",
       "company": "garden3d",
       "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -119,7 +34,7 @@
         "Branding",
         "Fotografie"
       ],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
@@ -181,7 +96,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 19,
+      "age_days": 20,
       "is_match": true,
       "is_new": true
     },
@@ -239,7 +154,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 8,
+      "age_days": 9,
       "is_match": true,
       "is_new": true
     },
@@ -253,7 +168,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 14,
+      "age_days": 15,
       "is_match": true,
       "is_new": true
     },
@@ -271,7 +186,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 18,
+      "age_days": 19,
       "is_match": true,
       "is_new": true
     }
