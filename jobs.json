@@ -1,9 +1,44 @@
 {
   "app": "Setza",
-  "updated": "2026-12-22T06:28:16Z",
+  "updated": "2026-12-22T14:29:20Z",
   "threshold": 60,
-  "count": 11,
+  "count": 17,
   "jobs": [
+    {
+      "title": "Service Designer:in (w/d/m)",
+      "company": "WEBUILDAI GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/webuildai-gmbh/service-designerin-cologne-17669",
+      "source": "Arbeitnow",
+      "location": "Cologne",
+      "remote": false,
+      "score": 87,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Packaging/Print"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Mediengestalter (m/w/d) – Webdesign & E-Commerce",
+      "company": "Sectionheroes",
+      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/mediengestalter-webdesign-e-commerce-berlin-297646",
+      "source": "Arbeitnow",
+      "location": "Berlin",
+      "remote": true,
+      "score": 87,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Packaging/Print",
+        "Branding",
+        "Social Media",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
     {
       "title": "Stage Graphic Designer H/F",
       "company": "Meteoria",
@@ -40,6 +75,22 @@
       "is_new": true
     },
     {
+      "title": "UX/UI Designer (m/w/d) – E-Commerce & CRO",
+      "company": "Sectionheroes",
+      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-95675",
+      "source": "Arbeitnow",
+      "location": "Berlin",
+      "remote": true,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
       "title": "Product Designer (UX/UI)",
       "company": "Wellis",
       "url": "https://www.arbeitnow.nl/jobs/companies/wellis/product-designer-ux-ui-rotterdam-438629",
@@ -51,7 +102,7 @@
       "tags": [
         "Fotografie"
       ],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -69,6 +120,20 @@
         "Fotografie"
       ],
       "age_days": 1,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Professional Learning Instructional Designer, Spanish Literacy Curriculum (Contractor Position)",
+      "company": "Wilson Language Training",
+      "url": "https://weworkremotely.com/remote-jobs/wilson-language-training-professional-learning-instructional-designer-spanish-literacy-curriculum-contractor-position?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "source": "WeWorkRemotely",
+      "location": "USA Only",
+      "remote": true,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -131,6 +196,34 @@
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
       "age_days": 21,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Conversational Designer - AI Services",
+      "company": "Five9",
+      "url": "https://jobicy.com/jobs/170422-conversational-designer-ai-services",
+      "source": "Jobicy",
+      "location": "UK",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Instructional Designer, OSINT Training – TRM Academy",
+      "company": "TRM Labs",
+      "url": "https://jobicy.com/jobs/170418-instructional-designer-osint-training-trm-academy",
+      "source": "Jobicy",
+      "location": "EMEA,  Argentina,  Brazil,  Canada,  USA",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
