@@ -1,6 +1,6 @@
 {
   "app": "Setza",
-  "updated": "2026-12-23T00:40:43Z",
+  "updated": "2026-12-23T06:51:39Z",
   "threshold": 60,
   "count": 12,
   "jobs": [
@@ -17,7 +17,7 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 25,
+      "age_days": 26,
       "is_match": true,
       "is_new": true
     },
@@ -64,7 +64,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 16,
+      "age_days": 17,
       "is_match": true,
       "is_new": true
     },
@@ -80,7 +80,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 16,
+      "age_days": 17,
       "is_match": true,
       "is_new": true
     },
@@ -110,31 +110,17 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 21,
+      "age_days": 22,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Conversational Designer - AI Services",
-      "company": "Five9",
-      "url": "https://jobicy.com/jobs/170422-conversational-designer-ai-services",
-      "source": "Jobicy",
-      "location": "UK",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Instructional Designer, OSINT Training – TRM Academy",
-      "company": "TRM Labs",
-      "url": "https://jobicy.com/jobs/170418-instructional-designer-osint-training-trm-academy",
-      "source": "Jobicy",
-      "location": "EMEA,  Argentina,  Brazil,  Canada,  USA",
-      "remote": true,
+      "title": "Product Designer (UI/UX)",
+      "company": "Bjak",
+      "url": "https://www.arbeitnow.ch/jobs/companies/bjak/product-designer-ui-ux-zurich-277695",
+      "source": "Arbeitnow",
+      "location": "Switzerland",
+      "remote": false,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
@@ -189,6 +175,20 @@
       "age_days": 19,
       "is_match": true,
       "is_new": true
+    },
+    {
+      "title": "Consultant.e Product Designer",
+      "company": "Thiga",
+      "url": "https://www.arbeitnow.fr/jobs/companies/thiga/consultante-product-designer-paris-131936",
+      "source": "Arbeitnow",
+      "location": "Paris",
+      "remote": false,
+      "score": 47,
+      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
+      "is_match": false,
+      "is_new": false
     }
   ]
 }
