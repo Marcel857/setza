@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-23T06:51:39Z",
+  "updated": "2026-12-23T14:37:26Z",
   "threshold": 60,
-  "count": 12,
+  "count": 13,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -48,7 +48,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -177,15 +177,34 @@
       "is_new": true
     },
     {
-      "title": "Consultant.e Product Designer",
-      "company": "Thiga",
-      "url": "https://www.arbeitnow.fr/jobs/companies/thiga/consultante-product-designer-paris-131936",
+      "title": "Graduate Product Designer 2027 (London)",
+      "company": "Deliveroo ",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-494746",
       "source": "Arbeitnow",
-      "location": "Paris",
+      "location": "London, England, United Kingdom",
       "remote": false,
-      "score": 47,
-      "reasons": "Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
+      "score": 55,
+      "reasons": "Junior/Einsteiger, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Branding",
+        "Junior"
+      ],
+      "age_days": 0,
+      "is_match": false,
+      "is_new": false
+    },
+    {
+      "title": "Aerospace Technical Designer",
+      "company": "OnTarget Communications",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/aerospace-technical-designer-basel-275333",
+      "source": "Arbeitnow",
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "remote": false,
+      "score": 42,
+      "reasons": "Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Fotografie"
+      ],
       "age_days": 0,
       "is_match": false,
       "is_new": false
