@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-24T14:45:28Z",
+  "updated": "2026-12-24T20:26:46Z",
   "threshold": 60,
-  "count": 17,
+  "count": 15,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -66,7 +66,7 @@
         "Branding",
         "Fotografie"
       ],
-      "age_days": 3,
+      "age_days": 4,
       "is_match": true,
       "is_new": true
     },
@@ -128,7 +128,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 21,
+      "age_days": 22,
       "is_match": true,
       "is_new": true
     },
@@ -175,34 +175,6 @@
       "is_new": true
     },
     {
-      "title": "(Canada) Learning Designer",
-      "company": "PointClickCare",
-      "url": "https://jobicy.com/jobs/171141-canada-learning-designer",
-      "source": "Jobicy",
-      "location": "Canada",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Visual and Motion Designer",
-      "company": "Consensys",
-      "url": "https://jobicy.com/jobs/171036-visual-and-motion-designer",
-      "source": "Jobicy",
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
       "title": "Product Designer, Terminal",
       "company": "Stripe",
       "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -214,7 +186,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 10,
+      "age_days": 11,
       "is_match": true,
       "is_new": true
     },
@@ -228,7 +200,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 16,
+      "age_days": 17,
       "is_match": true,
       "is_new": true
     },
@@ -246,7 +218,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 20,
+      "age_days": 21,
       "is_match": true,
       "is_new": true
     },
