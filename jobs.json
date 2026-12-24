@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-24T00:37:21Z",
+  "updated": "2026-12-24T06:59:50Z",
   "threshold": 60,
-  "count": 10,
+  "count": 11,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -17,7 +17,7 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 26,
+      "age_days": 27,
       "is_match": true,
       "is_new": true
     },
@@ -64,7 +64,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 17,
+      "age_days": 18,
       "is_match": true,
       "is_new": true
     },
@@ -80,7 +80,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 17,
+      "age_days": 18,
       "is_match": true,
       "is_new": true
     },
@@ -110,7 +110,21 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 22,
+      "age_days": 23,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer (f/m/d)",
+      "company": "isaraerospace",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/product-designer-parsdorf-bavaria-400409",
+      "source": "Arbeitnow",
+      "location": "Parsdorf, Bavaria",
+      "remote": false,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
