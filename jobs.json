@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-24T06:59:50Z",
+  "updated": "2026-12-24T14:45:28Z",
   "threshold": 60,
-  "count": 11,
+  "count": 17,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -18,6 +18,38 @@
         "Branding"
       ],
       "age_days": 27,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Brand Designer - AI & Ops",
+      "company": "Intonate",
+      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-ai-ops-zurich-333947",
+      "source": "Arbeitnow",
+      "location": "Zurich HQ",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Brand Designer - Web",
+      "company": "Intonate",
+      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-web-zurich-473068",
+      "source": "Arbeitnow",
+      "location": "Zurich HQ",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -48,7 +80,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
@@ -129,6 +161,48 @@
       "is_new": true
     },
     {
+      "title": "(US) Learning Designer",
+      "company": "PointClickCare",
+      "url": "https://jobicy.com/jobs/171148-us-learning-designer",
+      "source": "Jobicy",
+      "location": "USA",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "(Canada) Learning Designer",
+      "company": "PointClickCare",
+      "url": "https://jobicy.com/jobs/171141-canada-learning-designer",
+      "source": "Jobicy",
+      "location": "Canada",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Visual and Motion Designer",
+      "company": "Consensys",
+      "url": "https://jobicy.com/jobs/171036-visual-and-motion-designer",
+      "source": "Jobicy",
+      "location": "EMEA,  LATAM,  Canada,  USA",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
       "title": "Product Designer, Terminal",
       "company": "Stripe",
       "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -175,6 +249,23 @@
       "age_days": 20,
       "is_match": true,
       "is_new": true
+    },
+    {
+      "title": "Marketing & Brand Designer",
+      "company": "Spruce",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/marketing-brand-designer-london-22486",
+      "source": "Arbeitnow",
+      "location": "London",
+      "remote": false,
+      "score": 57,
+      "reasons": "Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Packaging/Print",
+        "Branding"
+      ],
+      "age_days": 0,
+      "is_match": false,
+      "is_new": false
     }
   ]
 }
