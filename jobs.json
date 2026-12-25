@@ -1,9 +1,59 @@
 {
   "app": "Setza",
-  "updated": "2026-12-25T00:32:59Z",
+  "updated": "2026-12-25T07:20:34Z",
   "threshold": 60,
-  "count": 13,
+  "count": 16,
   "jobs": [
+    {
+      "title": "(Junior) UX/UI Designer (m/w/d)",
+      "company": "ABRIO GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/abrio-gmbh/junior-ux-ui-designer-frankfurt-84620",
+      "source": "Arbeitnow",
+      "location": "Frankfurt, Hessen, Deutschland",
+      "remote": false,
+      "score": 90,
+      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [
+        "Branding",
+        "Fotografie",
+        "Junior"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Technical Fashion Designer",
+      "company": "Fresh Prints",
+      "url": "https://jobicy.com/jobs/171331-technical-fashion-designer-2",
+      "source": "Jobicy",
+      "location": "Philippines",
+      "remote": true,
+      "score": 82,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "tags": [
+        "Packaging/Print"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Development Associate (Fashion Designer)",
+      "company": "Fresh Prints",
+      "url": "https://jobicy.com/jobs/171321-product-development-associate-fashion-designer-2",
+      "source": "Jobicy",
+      "location": "Philippines",
+      "remote": true,
+      "score": 82,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "tags": [
+        "Packaging/Print"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
     {
       "title": "Content Designer II",
       "company": "Affirm",
@@ -17,7 +67,7 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 27,
+      "age_days": 28,
       "is_match": true,
       "is_new": true
     },
@@ -96,7 +146,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 18,
+      "age_days": 19,
       "is_match": true,
       "is_new": true
     },
@@ -112,7 +162,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 18,
+      "age_days": 19,
       "is_match": true,
       "is_new": true
     },
@@ -142,17 +192,17 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 23,
+      "age_days": 24,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Product Designer (f/m/d)",
-      "company": "isaraerospace",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/product-designer-parsdorf-bavaria-400409",
-      "source": "Arbeitnow",
-      "location": "Parsdorf, Bavaria",
-      "remote": false,
+      "title": "Graphic Designer",
+      "company": "Five9",
+      "url": "https://jobicy.com/jobs/171313-graphic-designer-2",
+      "source": "Jobicy",
+      "location": "USA",
+      "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
