@@ -1,6 +1,6 @@
 {
   "app": "Setza",
-  "updated": "2026-12-25T14:59:07Z",
+  "updated": "2026-12-25T20:28:13Z",
   "threshold": 60,
   "count": 15,
   "jobs": [
@@ -102,7 +102,7 @@
         "Branding",
         "Fotografie"
       ],
-      "age_days": 4,
+      "age_days": 5,
       "is_match": true,
       "is_new": true
     },
@@ -164,7 +164,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 22,
+      "age_days": 23,
       "is_match": true,
       "is_new": true
     },
@@ -194,7 +194,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 11,
+      "age_days": 12,
       "is_match": true,
       "is_new": true
     },
@@ -208,7 +208,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 17,
+      "age_days": 18,
       "is_match": true,
       "is_new": true
     },
@@ -226,7 +226,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 21,
+      "age_days": 22,
       "is_match": true,
       "is_new": true
     },
