@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-24T20:26:46Z",
+  "updated": "2026-12-25T00:32:59Z",
   "threshold": 60,
-  "count": 15,
+  "count": 13,
   "jobs": [
     {
       "title": "Content Designer II",
@@ -161,20 +161,6 @@
       "is_new": true
     },
     {
-      "title": "(US) Learning Designer",
-      "company": "PointClickCare",
-      "url": "https://jobicy.com/jobs/171148-us-learning-designer",
-      "source": "Jobicy",
-      "location": "USA",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
       "title": "Product Designer, Terminal",
       "company": "Stripe",
       "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -221,23 +207,6 @@
       "age_days": 21,
       "is_match": true,
       "is_new": true
-    },
-    {
-      "title": "Marketing & Brand Designer",
-      "company": "Spruce",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/marketing-brand-designer-london-22486",
-      "source": "Arbeitnow",
-      "location": "London",
-      "remote": false,
-      "score": 57,
-      "reasons": "Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Branding"
-      ],
-      "age_days": 0,
-      "is_match": false,
-      "is_new": false
     }
   ]
 }
