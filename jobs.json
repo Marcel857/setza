@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-26T18:36:48Z",
+  "updated": "2026-12-26T22:36:25Z",
   "threshold": 60,
-  "count": 18,
+  "count": 14,
   "jobs": [
     {
       "title": "Grafik- & Editorial Designer/in (80–100 %)",
@@ -175,62 +175,6 @@
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
       "age_days": 25,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Learning / Instructional Designer, AI Enablement",
-      "company": "Xdesign",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/learning-instructional-designer-ai-enablement-265302",
-      "source": "Arbeitnow",
-      "location": "",
-      "remote": false,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Korepetytor / korepetytorka online / prywatny nauczyciel - elastyczny grafik",
-      "company": "Tus Media Poland",
-      "url": "https://himalayas.app/companies/tus-media-poland/jobs/korepetytor-korepetytorka-online-prywatny-nauczyciel-elastyczny-grafik?utm_source=api",
-      "source": "Himalayas",
-      "location": "Poland",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Korepetytor online / prywatny nauczyciel – praca zdalna, elastyczny grafik",
-      "company": "Tus Media Poland",
-      "url": "https://himalayas.app/companies/tus-media-poland/jobs/korepetytor-online-prywatny-nauczyciel-praca-zdalna-elastyczny-grafik?utm_source=api",
-      "source": "Himalayas",
-      "location": "Poland",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Korepetytor / Nauczyciel online – praca zdalna, elastyczny grafik",
-      "company": "Tus Media Poland",
-      "url": "https://himalayas.app/companies/tus-media-poland/jobs/korepetytor-nauczyciel-online-praca-zdalna-elastyczny-grafik?utm_source=api",
-      "source": "Himalayas",
-      "location": "Poland",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
