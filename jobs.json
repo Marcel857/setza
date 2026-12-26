@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-26T00:26:06Z",
+  "updated": "2026-12-26T06:25:56Z",
   "threshold": 60,
-  "count": 16,
+  "count": 15,
   "jobs": [
     {
       "title": "Grafik- & Editorial Designer/in (80–100 %)",
@@ -35,7 +35,37 @@
         "Packaging/Print",
         "Branding"
       ],
-      "age_days": 28,
+      "age_days": 29,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "360Learning",
+      "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-product-designer-10960",
+      "source": "Arbeitnow",
+      "location": "Paris, Remote",
+      "remote": false,
+      "score": 80,
+      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Gehalt angegeben",
+      "tags": [
+        "Junior"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Electrical Systems Designer (all genders)",
+      "company": "væridion",
+      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/electrical-systems-designer-all-genders-munich-327423",
+      "source": "Arbeitnow",
+      "location": "Munich HQ",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -114,7 +144,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 19,
+      "age_days": 20,
       "is_match": true,
       "is_new": true
     },
@@ -130,7 +160,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 19,
+      "age_days": 20,
       "is_match": true,
       "is_new": true
     },
@@ -160,35 +190,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 24,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Mobile UI Designer",
-      "company": "BJAK",
-      "url": "https://jobicy.com/jobs/171609-mobile-ui-designer-2",
-      "source": "Jobicy",
-      "location": "South Korea",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer (UI/UX)",
-      "company": "BJAK",
-      "url": "https://jobicy.com/jobs/171608-product-designer-ui-ux-2",
-      "source": "Jobicy",
-      "location": "Sweden",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
+      "age_days": 25,
       "is_match": true,
       "is_new": true
     },
@@ -239,22 +241,6 @@
       "age_days": 22,
       "is_match": true,
       "is_new": true
-    },
-    {
-      "title": "Aerospace Technical Designer",
-      "company": "OnTarget Communications",
-      "url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/aerospace-technical-designer-auch-418560",
-      "source": "Arbeitnow",
-      "location": "Auch, Occitanie, France",
-      "remote": false,
-      "score": 42,
-      "reasons": "Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": false,
-      "is_new": false
     }
   ]
 }
