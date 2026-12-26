@@ -1,27 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-25T20:28:13Z",
+  "updated": "2026-12-26T00:26:06Z",
   "threshold": 60,
-  "count": 15,
+  "count": 16,
   "jobs": [
-    {
-      "title": "(Junior) UX/UI Designer (m/w/d)",
-      "company": "ABRIO GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/abrio-gmbh/junior-ux-ui-designer-frankfurt-84620",
-      "source": "Arbeitnow",
-      "location": "Frankfurt, Hessen, Deutschland",
-      "remote": false,
-      "score": 90,
-      "reasons": "100% Remote, Junior/Einsteiger, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding",
-        "Fotografie",
-        "Junior"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Grafik- & Editorial Designer/in (80–100 %)",
       "company": "Complemedia AG",
@@ -179,6 +161,34 @@
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
       "age_days": 24,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Mobile UI Designer",
+      "company": "BJAK",
+      "url": "https://jobicy.com/jobs/171609-mobile-ui-designer-2",
+      "source": "Jobicy",
+      "location": "South Korea",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer (UI/UX)",
+      "company": "BJAK",
+      "url": "https://jobicy.com/jobs/171608-product-designer-ui-ux-2",
+      "source": "Jobicy",
+      "location": "Sweden",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
