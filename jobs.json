@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-27T02:12:18Z",
+  "updated": "2026-12-27T09:10:04Z",
   "threshold": 60,
-  "count": 14,
+  "count": 12,
   "jobs": [
     {
       "title": "Grafik- & Editorial Designer/in (80–100 %)",
@@ -23,23 +23,6 @@
       "is_new": true
     },
     {
-      "title": "Content Designer II",
-      "company": "Affirm",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-content-designer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "source": "WeWorkRemotely",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "score": 82,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
-      "tags": [
-        "Packaging/Print",
-        "Branding"
-      ],
-      "age_days": 29,
-      "is_match": true,
-      "is_new": true
-    },
-    {
       "title": "Product Designer",
       "company": "360Learning",
       "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-product-designer-10960",
@@ -51,7 +34,7 @@
       "tags": [
         "Junior"
       ],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -65,23 +48,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Brand Designer - AI & Ops",
-      "company": "Intonate",
-      "url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-ai-ops-zurich-333947",
-      "source": "Arbeitnow",
-      "location": "Zurich HQ",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 2,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -112,7 +79,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 4,
+      "age_days": 5,
       "is_match": true,
       "is_new": true
     },
@@ -128,7 +95,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 20,
+      "age_days": 21,
       "is_match": true,
       "is_new": true
     },
@@ -144,7 +111,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 20,
+      "age_days": 21,
       "is_match": true,
       "is_new": true
     },
@@ -174,7 +141,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 25,
+      "age_days": 26,
       "is_match": true,
       "is_new": true
     },
