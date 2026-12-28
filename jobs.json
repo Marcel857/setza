@@ -1,9 +1,26 @@
 {
   "app": "Setza",
-  "updated": "2026-12-28T07:40:55Z",
+  "updated": "2026-12-28T18:28:47Z",
   "threshold": 60,
-  "count": 10,
+  "count": 12,
   "jobs": [
+    {
+      "title": "Illustrator:in / Grafikdesigner:in (m/w/d) bei Online-Concept-Store",
+      "company": "OODMOO",
+      "url": "https://www.arbeitnow.com/jobs/companies/oodmoo/illustratorin-grafikdesignerin-bei-online-concept-store-berlin-225278",
+      "source": "Arbeitnow",
+      "location": "Berlin",
+      "remote": true,
+      "score": 82,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "tags": [
+        "Packaging/Print",
+        "Fotografie"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
     {
       "title": "Motion Designer",
       "company": "garden3d",
@@ -17,7 +34,7 @@
         "Branding",
         "Fotografie"
       ],
-      "age_days": 7,
+      "age_days": 8,
       "is_match": true,
       "is_new": true
     },
@@ -31,7 +48,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 5,
+      "age_days": 6,
       "is_match": true,
       "is_new": true
     },
@@ -98,6 +115,36 @@
       "is_new": true
     },
     {
+      "title": "Brand Designer",
+      "company": "Phantom",
+      "url": "https://jobicy.com/jobs/172481-brand-designer-3",
+      "source": "Jobicy",
+      "location": "USA",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Designer (Temporary)",
+      "company": "The New York Times",
+      "url": "https://jobicy.com/jobs/172467-designer-temporary",
+      "source": "Jobicy",
+      "location": "USA",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [],
+      "age_days": 0,
+      "is_match": true,
+      "is_new": true
+    },
+    {
       "title": "Product Designer, Terminal",
       "company": "Stripe",
       "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -123,7 +170,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 20,
+      "age_days": 21,
       "is_match": true,
       "is_new": true
     },
@@ -144,23 +191,6 @@
       "age_days": 24,
       "is_match": true,
       "is_new": true
-    },
-    {
-      "title": "Graduate Product Designer 2027 (London)",
-      "company": "Deliveroo",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-37678",
-      "source": "Arbeitnow",
-      "location": "London",
-      "remote": false,
-      "score": 55,
-      "reasons": "Junior/Einsteiger, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding",
-        "Junior"
-      ],
-      "age_days": 0,
-      "is_match": false,
-      "is_new": false
     }
   ]
 }
