@@ -1,26 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-29T02:02:45Z",
+  "updated": "2026-12-29T09:50:38Z",
   "threshold": 60,
-  "count": 11,
+  "count": 9,
   "jobs": [
-    {
-      "title": "Illustrator:in / Grafikdesigner:in (m/w/d) bei Online-Concept-Store",
-      "company": "OODMOO",
-      "url": "https://www.arbeitnow.com/jobs/companies/oodmoo/illustratorin-grafikdesignerin-bei-online-concept-store-berlin-225278",
-      "source": "Arbeitnow",
-      "location": "Berlin",
-      "remote": true,
-      "score": 82,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
-      "tags": [
-        "Packaging/Print",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "Motion Designer",
       "company": "garden3d",
@@ -48,7 +31,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 6,
+      "age_days": 7,
       "is_match": true,
       "is_new": true
     },
@@ -64,7 +47,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 22,
+      "age_days": 23,
       "is_match": true,
       "is_new": true
     },
@@ -80,7 +63,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 22,
+      "age_days": 23,
       "is_match": true,
       "is_new": true
     },
@@ -110,21 +93,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 27,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer",
-      "company": "Binance",
-      "url": "https://jobicy.com/jobs/172817-product-designer",
-      "source": "Jobicy",
-      "location": "Singapore",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
+      "age_days": 28,
       "is_match": true,
       "is_new": true
     },
