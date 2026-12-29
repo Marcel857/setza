@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-28T18:28:47Z",
+  "updated": "2026-12-29T02:02:45Z",
   "threshold": 60,
-  "count": 12,
+  "count": 11,
   "jobs": [
     {
       "title": "Illustrator:in / Grafikdesigner:in (m/w/d) bei Online-Concept-Store",
@@ -96,7 +96,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 25,
+      "age_days": 26,
       "is_match": true,
       "is_new": true
     },
@@ -115,27 +115,11 @@
       "is_new": true
     },
     {
-      "title": "Brand Designer",
-      "company": "Phantom",
-      "url": "https://jobicy.com/jobs/172481-brand-designer-3",
+      "title": "Product Designer",
+      "company": "Binance",
+      "url": "https://jobicy.com/jobs/172817-product-designer",
       "source": "Jobicy",
-      "location": "USA",
-      "remote": true,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Designer (Temporary)",
-      "company": "The New York Times",
-      "url": "https://jobicy.com/jobs/172467-designer-temporary",
-      "source": "Jobicy",
-      "location": "USA",
+      "location": "Singapore",
       "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
@@ -156,7 +140,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 14,
+      "age_days": 15,
       "is_match": true,
       "is_new": true
     },
@@ -188,7 +172,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 24,
+      "age_days": 25,
       "is_match": true,
       "is_new": true
     }
