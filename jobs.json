@@ -1,6 +1,6 @@
 {
   "app": "Setza",
-  "updated": "2026-12-29T09:50:38Z",
+  "updated": "2026-12-29T17:40:48Z",
   "threshold": 60,
   "count": 9,
   "jobs": [
@@ -17,7 +17,7 @@
         "Branding",
         "Fotografie"
       ],
-      "age_days": 8,
+      "age_days": 9,
       "is_match": true,
       "is_new": true
     },
