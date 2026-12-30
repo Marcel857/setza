@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-30T11:30:32Z",
+  "updated": "2026-12-30T18:58:58Z",
   "threshold": 60,
-  "count": 16,
+  "count": 12,
   "jobs": [
     {
       "title": "Motion Designer",
@@ -17,7 +17,7 @@
         "Branding",
         "Fotografie"
       ],
-      "age_days": 9,
+      "age_days": 10,
       "is_match": true,
       "is_new": true
     },
@@ -79,7 +79,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 27,
+      "age_days": 28,
       "is_match": true,
       "is_new": true
     },
@@ -94,66 +94,6 @@
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
       "age_days": 29,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Mobile UI Designer",
-      "company": "Bjak",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/mobile-ui-designer-germany-303949",
-      "source": "Arbeitnow",
-      "location": "Germany",
-      "remote": false,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer (UI/UX)",
-      "company": "Bjak",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/product-designer-ui-ux-germany-261855",
-      "source": "Arbeitnow",
-      "location": "Germany",
-      "remote": false,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "UI Designer - AI Neobank App",
-      "company": "Bjak",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/ui-designer-ai-neobank-app-germany-102375",
-      "source": "Arbeitnow",
-      "location": "Germany",
-      "remote": false,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Mobile UI Designer",
-      "company": "Bjak",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bjak/mobile-ui-designer-london-463006",
-      "source": "Arbeitnow",
-      "location": "United Kingdom",
-      "remote": false,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -213,7 +153,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 16,
+      "age_days": 17,
       "is_match": true,
       "is_new": true
     },
@@ -227,7 +167,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 22,
+      "age_days": 23,
       "is_match": true,
       "is_new": true
     },
@@ -245,7 +185,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 26,
+      "age_days": 27,
       "is_match": true,
       "is_new": true
     }
