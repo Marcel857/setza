@@ -1,28 +1,9 @@
 {
   "app": "Setza",
-  "updated": "2026-12-29T23:01:04Z",
+  "updated": "2026-12-30T03:36:14Z",
   "threshold": 60,
   "count": 11,
   "jobs": [
-    {
-      "title": "Grafikdesigner/-in – Remote (m/w/d)",
-      "company": "Roman Mayer GmbH",
-      "url": "https://himalayas.app/companies/roman-mayer-gmbh/jobs/grafikdesigner-in-remote-m-w-d?utm_source=api",
-      "source": "Himalayas",
-      "location": "Germany",
-      "remote": true,
-      "score": 87,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Packaging/Print",
-        "Branding",
-        "Social Media",
-        "Fotografie"
-      ],
-      "age_days": 0,
-      "is_match": true,
-      "is_new": true
-    },
     {
       "title": "UX/UI Designer (m/f/d)",
       "company": "Quantum-Systems GmbH",
@@ -129,6 +110,22 @@
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
       "age_days": 28,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Product Designer",
+      "company": "Novel",
+      "url": "https://jobicy.com/jobs/173235-product-designer-2",
+      "source": "Jobicy",
+      "location": "USA",
+      "remote": true,
+      "score": 72,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
+      "tags": [
+        "Branding"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
