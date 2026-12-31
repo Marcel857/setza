@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-31T07:00:53Z",
+  "updated": "2026-12-31T15:34:41Z",
   "threshold": 60,
-  "count": 11,
+  "count": 10,
   "jobs": [
     {
       "title": "Motion Designer",
@@ -31,7 +31,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 8,
+      "age_days": 9,
       "is_match": true,
       "is_new": true
     },
@@ -98,32 +98,19 @@
       "is_new": true
     },
     {
-      "title": "Mobile UI Designer",
-      "company": "Bjak",
-      "url": "https://www.arbeitnow.nl/jobs/companies/bjak/mobile-ui-designer-netherlands-450740",
-      "source": "Arbeitnow",
-      "location": "Netherlands",
-      "remote": false,
+      "title": "Graphic Designer (KGM)",
+      "company": "RMA Group Company Limited",
+      "url": "https://himalayas.app/companies/rma-group-company-limited/jobs/graphic-designer-kgm?utm_source=api",
+      "source": "Himalayas",
+      "location": "Cambodia",
+      "remote": true,
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [
-        "Branding"
+        "Branding",
+        "Fotografie"
       ],
-      "age_days": 1,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Product Designer (UI/UX)",
-      "company": "Bjak",
-      "url": "https://www.arbeitnow.nl/jobs/companies/bjak/product-designer-ui-ux-netherlands-206955",
-      "source": "Arbeitnow",
-      "location": "Netherlands",
-      "remote": false,
-      "score": 72,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
-      "tags": [],
-      "age_days": 1,
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
