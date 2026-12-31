@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2026-12-31T00:23:18Z",
+  "updated": "2026-12-31T07:00:53Z",
   "threshold": 60,
-  "count": 12,
+  "count": 11,
   "jobs": [
     {
       "title": "Motion Designer",
@@ -47,7 +47,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 24,
+      "age_days": 25,
       "is_match": true,
       "is_new": true
     },
@@ -63,7 +63,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 24,
+      "age_days": 25,
       "is_match": true,
       "is_new": true
     },
@@ -84,20 +84,6 @@
       "is_new": true
     },
     {
-      "title": "Product Designer, Money",
-      "company": "MetaMask",
-      "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "source": "WeWorkRemotely",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [],
-      "age_days": 29,
-      "is_match": true,
-      "is_new": true
-    },
-    {
       "title": "UI Designer - AI Neobank App",
       "company": "Bjak",
       "url": "https://www.arbeitnow.ch/jobs/companies/bjak/ui-designer-ai-neobank-app-zurich-102529",
@@ -107,7 +93,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -123,7 +109,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
@@ -137,7 +123,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 0,
+      "age_days": 1,
       "is_match": true,
       "is_new": true
     },
