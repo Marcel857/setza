@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2027-01-01T02:22:50Z",
+  "updated": "2027-01-01T09:59:41Z",
   "threshold": 60,
-  "count": 9,
+  "count": 10,
   "jobs": [
     {
       "title": "UI/UX Designer (Remote Opportunity)",
@@ -17,6 +17,22 @@
         "Packaging/Print"
       ],
       "age_days": 1,
+      "is_match": true,
+      "is_new": true
+    },
+    {
+      "title": "Apparel Designer (Tech Packs)",
+      "company": "Fresh Prints",
+      "url": "https://jobicy.com/jobs/174078-apparel-designer-tech-packs",
+      "source": "Jobicy",
+      "location": "Philippines",
+      "remote": true,
+      "score": 82,
+      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "tags": [
+        "Packaging/Print"
+      ],
+      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -47,7 +63,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 9,
+      "age_days": 10,
       "is_match": true,
       "is_new": true
     },
@@ -63,7 +79,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 25,
+      "age_days": 26,
       "is_match": true,
       "is_new": true
     },
@@ -79,7 +95,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 25,
+      "age_days": 26,
       "is_match": true,
       "is_new": true
     },
