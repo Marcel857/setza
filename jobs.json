@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2027-01-01T18:04:13Z",
+  "updated": "2027-01-01T23:56:20Z",
   "threshold": 60,
-  "count": 10,
+  "count": 9,
   "jobs": [
     {
       "title": "UI/UX Designer (Remote Opportunity)",
@@ -100,22 +100,6 @@
       "is_new": true
     },
     {
-      "title": "Sr. Product Designer - Measurement, Data, & AI",
-      "company": "Pinterest",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "source": "WeWorkRemotely",
-      "location": "Anywhere in the World",
-      "remote": true,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 29,
-      "is_match": true,
-      "is_new": true
-    },
-    {
       "title": "Product Designer, Terminal",
       "company": "Stripe",
       "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -127,7 +111,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 18,
+      "age_days": 19,
       "is_match": true,
       "is_new": true
     },
@@ -159,7 +143,7 @@
         "Social Media",
         "Fotografie"
       ],
-      "age_days": 28,
+      "age_days": 29,
       "is_match": true,
       "is_new": true
     }
