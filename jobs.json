@@ -1,6 +1,6 @@
 {
   "app": "Setza",
-  "updated": "2027-01-01T09:59:41Z",
+  "updated": "2027-01-01T18:04:13Z",
   "threshold": 60,
   "count": 10,
   "jobs": [
@@ -16,21 +16,21 @@
       "tags": [
         "Packaging/Print"
       ],
-      "age_days": 1,
+      "age_days": 2,
       "is_match": true,
       "is_new": true
     },
     {
-      "title": "Apparel Designer (Tech Packs)",
-      "company": "Fresh Prints",
-      "url": "https://jobicy.com/jobs/174078-apparel-designer-tech-packs",
-      "source": "Jobicy",
-      "location": "Philippines",
-      "remote": true,
-      "score": 82,
-      "reasons": "100% Remote, Design-Fokus, Packaging/Print, Deutsch ausreichend",
+      "title": "Web Designer at AIOS — Remote, $100k-$200k/yr (including equity)",
+      "company": "AIOS (YC W20/S21)",
+      "url": "https://www.arbeitnow.com/jobs/companies/aios-yc-w20s21/web-designer-at-aios-remote-100k-200k-yr-including-equity-berlin-169068",
+      "source": "Arbeitnow",
+      "location": "Remote (EU)",
+      "remote": false,
+      "score": 77,
+      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [
-        "Packaging/Print"
+        "Branding"
       ],
       "age_days": 0,
       "is_match": true,
@@ -49,7 +49,7 @@
         "Branding",
         "Fotografie"
       ],
-      "age_days": 11,
+      "age_days": 12,
       "is_match": true,
       "is_new": true
     },
@@ -141,7 +141,7 @@
       "score": 72,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend",
       "tags": [],
-      "age_days": 24,
+      "age_days": 25,
       "is_match": true,
       "is_new": true
     },
