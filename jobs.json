@@ -1,8 +1,8 @@
 {
   "app": "Setza",
-  "updated": "2027-01-02T04:57:37Z",
+  "updated": "2027-01-02T11:58:45Z",
   "threshold": 60,
-  "count": 10,
+  "count": 9,
   "jobs": [
     {
       "title": "UI/UX Designer (Remote Opportunity)",
@@ -17,22 +17,6 @@
         "Packaging/Print"
       ],
       "age_days": 2,
-      "is_match": true,
-      "is_new": true
-    },
-    {
-      "title": "Web Designer at AIOS — Remote, $100k-$200k/yr (including equity)",
-      "company": "AIOS (YC W20/S21)",
-      "url": "https://www.arbeitnow.com/jobs/companies/aios-yc-w20s21/web-designer-at-aios-remote-100k-200k-yr-including-equity-berlin-169068",
-      "source": "Arbeitnow",
-      "location": "Remote (EU)",
-      "remote": false,
-      "score": 77,
-      "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
-      "tags": [
-        "Branding"
-      ],
-      "age_days": 0,
       "is_match": true,
       "is_new": true
     },
@@ -63,7 +47,7 @@
       "score": 77,
       "reasons": "100% Remote, Design-Fokus, Deutsch ausreichend, Gehalt angegeben",
       "tags": [],
-      "age_days": 10,
+      "age_days": 11,
       "is_match": true,
       "is_new": true
     },
@@ -79,7 +63,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 26,
+      "age_days": 27,
       "is_match": true,
       "is_new": true
     },
@@ -95,7 +79,7 @@
       "tags": [
         "Branding"
       ],
-      "age_days": 26,
+      "age_days": 27,
       "is_match": true,
       "is_new": true
     },
